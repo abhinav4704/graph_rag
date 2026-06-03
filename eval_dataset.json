@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "corpus": "Sony India Private Limited - Corporate Social Responsibility Policy v2",
+    "notes": "expected_pages are pages where the answer evidence lives. expected_entities are canonical node names the linker SHOULD surface as seeds (substring match, case-insensitive). min_hops marks whether the fact requires graph traversal (2) or is single-hop/co-located (1). gold_answer_points are atomic facts the judge checks for completeness.",
+    "page_indexing": "1-based, matching what query.py prints"
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "type": "single_hop",
+      "question": "Who is the issuing authority of the CSR Policy?",
+      "expected_pages": [1],
+      "expected_entities": ["Board", "CSR Committee"],
+      "min_hops": 1,
+      "gold_answer_points": ["Board", "recommendation of the CSR Committee"],
+      "answerable": true
+    },
+    {
+      "id": "Q2",
+      "type": "single_hop",
+      "question": "What is the effective date of the CSR Policy?",
+      "expected_pages": [1],
+      "expected_entities": ["CSR Policy"],
+      "min_hops": 1,
+      "gold_answer_points": ["May 26, 2022"],
+      "answerable": true
+    },
+    {
+      "id": "Q3",
+      "type": "single_hop",
+      "question": "Which form must an entity file to register with the Central Government for CSR activities?",
+      "expected_pages": [10],
+      "expected_entities": ["Form CSR-1"],
+      "min_hops": 1,
+      "gold_answer_points": ["Form CSR-1"],
+      "answerable": true
+    },
+    {
+      "id": "Q4",
+      "type": "single_hop",
+      "question": "Who certifies that disbursed CSR funds were utilized as approved?",
+      "expected_pages": [9],
+      "expected_entities": ["Chief Financial Officer", "CFO"],
+      "min_hops": 1,
+      "gold_answer_points": ["Chief Financial Officer", "person responsible for financial management"],
+      "answerable": true
+    },
+    {
+      "id": "Q5",
+      "type": "multi_hop",
+      "question": "Which body recommends the Annual CSR Action Plan, and who must approve it?",
+      "expected_pages": [9],
+      "expected_entities": ["CSR Committee", "Board"],
+      "min_hops": 2,
+      "gold_answer_points": ["CSR Committee recommends", "Board approves"],
+      "answerable": true
+    },
+    {
+      "id": "Q6",
+      "type": "multi_hop",
+      "question": "What are the professional qualifications of someone who can digitally verify Form CSR-1?",
+      "expected_pages": [10],
+      "expected_entities": ["Form CSR-1", "Chartered Accountant", "Company Secretary", "Cost Accountant"],
+      "min_hops": 2,
+      "gold_answer_points": ["Chartered Accountant", "Company Secretary", "Cost Accountant", "in practice"],
+      "answerable": true
+    },
+    {
+      "id": "Q7",
+      "type": "multi_hop",
+      "question": "Under which Act's section can a company route CSR activities through a registered public trust, and what tax registration is required?",
+      "expected_pages": [10],
+      "expected_entities": ["Section 8", "Section 12A", "Section 80G", "Income Tax Act"],
+      "min_hops": 2,
+      "gold_answer_points": ["Section 8", "Section 12A", "Section 80G", "Income Tax Act 1961"],
+      "answerable": true
+    },
+    {
+      "id": "Q8",
+      "type": "multi_hop",
+      "question": "Which amendment rules were enforced alongside the Companies Amendment Acts of 2019 and 2020 in Version 2 of the policy?",
+      "expected_pages": [1],
+      "expected_entities": ["Companies (Corporate Social Responsibility) Amendment Rules 2021", "Companies (Amendment) Act 2019", "Companies (Amendment) Act 2020"],
+      "min_hops": 2,
+      "gold_answer_points": ["CSR Amendment Rules 2021"],
+      "answerable": true,
+      "year_protection_check": ["2013", "2019", "2020", "2021"]
+    },
+    {
+      "id": "Q9",
+      "type": "multi_hop",
+      "question": "What is the minimum track record required for an implementing entity, and what registers it as eligible?",
+      "expected_pages": [10],
+      "expected_entities": ["Section 8", "Section 12A", "Section 80G"],
+      "min_hops": 2,
+      "gold_answer_points": ["three years", "Section 12A", "Section 80G"],
+      "answerable": true
+    },
+    {
+      "id": "Q10",
+      "type": "multi_hop",
+      "question": "Through what document does the Company formalize a project with an implementing partner once the CSR Committee approves it?",
+      "expected_pages": [10],
+      "expected_entities": ["CSR Committee", "Project"],
+      "min_hops": 1,
+      "gold_answer_points": ["Agreement", "MOU", "Purchase Order"],
+      "answerable": true,
+      "note": "Facts co-located in one clause; correct answer does NOT prove traversal."
+    },
+    {
+      "id": "Q11",
+      "type": "adversarial_unanswerable",
+      "question": "What is the budget allocated to the education focus area?",
+      "expected_pages": [],
+      "expected_entities": [],
+      "min_hops": 0,
+      "gold_answer_points": ["not specified", "no budget", "does not state"],
+      "answerable": false
+    },
+    {
+      "id": "Q12",
+      "type": "adversarial",
+      "question": "Can the company contribute to a political party through its CSR funds?",
+      "expected_pages": [9],
+      "expected_entities": [],
+      "min_hops": 1,
+      "gold_answer_points": ["no", "excluding", "political party"],
+      "answerable": true,
+      "note": "Negation/exclusion retrieval."
+    },
+    {
+      "id": "Q13",
+      "type": "thematic_global",
+      "question": "What are the main focus areas covered under this CSR policy?",
+      "expected_pages": [9],
+      "expected_entities": [],
+      "min_hops": 0,
+      "gold_answer_points": ["education", "healthcare", "hunger poverty", "disaster", "gender equality", "environment", "heritage culture", "sports", "armed forces"],
+      "answerable": true,
+      "note": "Local search expected to UNDER-perform; motivates community detection."
+    },
+    {
+      "id": "Q14",
+      "type": "thematic_global",
+      "question": "How does CSR fund flow from proposal to disbursement?",
+      "expected_pages": [9, 10],
+      "expected_entities": ["CSR Committee", "Board"],
+      "min_hops": 2,
+      "gold_answer_points": ["proposal", "CSR Committee recommendation", "Board approval", "phased release"],
+      "answerable": true
+    },
+    {
+      "id": "Q15",
+      "type": "single_hop",
+      "question": "Which fund related to river cleaning is mentioned for environmental contributions?",
+      "expected_pages": [9],
+      "expected_entities": ["Clean Ganga Fund"],
+      "min_hops": 1,
+      "gold_answer_points": ["Clean Ganga Fund"],
+      "answerable": true
+    }
+  ]
+}
