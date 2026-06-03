@@ -1,3 +1,8 @@
+from __future__ import annotations
+
+import re
+from pathlib import Path
+
 import tiktoken
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
@@ -17,44 +22,45 @@ def count_tokens(text: str) -> int:
 # RECORD CREATION
 # ============================================================
 
+def _safe_prefix(source_name: str) -> str:
+    """Derive a filesystem-safe chunk ID prefix from a PDF path/name."""
+    stem = Path(source_name).stem
+    safe = re.sub(r"[^\w]", "_", stem)[:30].strip("_")
+    return safe or "chunk"
+
+
 def create_chunk_records(
     pages,
-    source_name
+    source_name,
+    chunk_id_prefix: str | None = None,
 ):
     """
-    Convert page blocks into linear records while
-    preserving document order.
+    Convert page blocks into linear records while preserving document order.
 
-    Input:
+    Parameters
+    ----------
+    pages          : output of read_pdfs.extract_pdf_structure
+    source_name    : original PDF path/filename (stored as ``source``)
+    chunk_id_prefix: optional prefix for chunk IDs (e.g. PDF stem).
+                     Defaults to a sanitized version of source_name.
+                     Use an explicit prefix when processing multiple PDFs
+                     to guarantee ID uniqueness across documents.
 
-    [
-        {
-            "page_no": 1,
-            "blocks": [
-                {
-                    "type": "paragraph",
-                    "content": "..."
-                },
-                {
-                    "type": "table",
-                    "content": "..."
-                }
-            ]
-        }
-    ]
-
-    Output:
-
-    [
-        {
-            "chunk_id": "chunk_00001",
-            ...
-        }
-    ]
+    Each record includes:
+        chunk_id    – "<prefix>_00001"
+        source      – full source_name (path)
+        source_file – just the filename (e.g. "report.pdf")
+        page_no     – 1-based page number
+        chunk_type  – "paragraph" | "table"
+        token_count – tiktoken cl100k_base token count
+        chunk_text  – raw text content
     """
+    if chunk_id_prefix is None:
+        chunk_id_prefix = _safe_prefix(source_name)
+
+    source_file = Path(source_name).name
 
     records = []
-
     chunk_counter = 1
 
     for page in pages:
@@ -67,12 +73,13 @@ def create_chunk_records(
 
             records.append(
                 {
-                    "chunk_id": f"chunk_{chunk_counter:05d}",
+                    "chunk_id": f"{chunk_id_prefix}_{chunk_counter:05d}",
                     "source": source_name,
+                    "source_file": source_file,
                     "page_no": page_no,
                     "chunk_type": block["type"],
                     "token_count": count_tokens(text),
-                    "chunk_text": text
+                    "chunk_text": text,
                 }
             )
 

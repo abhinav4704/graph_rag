@@ -1,0 +1,727 @@
+[
+  {
+    "id": "Q1",
+    "type": "single_hop",
+    "min_hops": 1,
+    "answerable": true,
+    "answer": "The issuing authority of the CSR Policy is the Board, on the recommendation of the CSR Committee. This is stated in Chunk 1 on page 1 of the report.pdf.",
+    "pages_retrieved": [
+      1,
+      2,
+      4,
+      9,
+      11,
+      12
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "CSR Policy",
+        0.8088703751564026
+      ],
+      [
+        "CSR Rules",
+        0.7839645147323608
+      ],
+      [
+        "Corporate Social Responsibility Policy",
+        0.7549803256988525
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 10.69,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.167,
+      "top_seed_score": 0.809,
+      "seed_brittle": false,
+      "relevant_seed_hit": false
+    },
+    "point_coverage": 1.0,
+    "chunk_id_leak": true,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  },
+  {
+    "id": "Q2",
+    "type": "single_hop",
+    "min_hops": 1,
+    "answerable": true,
+    "answer": "The effective date of the CSR Policy is May 26, 2022. This information is found in Chunk 1 on page 1 of the report.pdf document.",
+    "pages_retrieved": [
+      1,
+      2,
+      11,
+      12
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "CSR Policy",
+        0.809839129447937
+      ],
+      [
+        "CSR Budget",
+        0.7646501064300537
+      ],
+      [
+        "Corporate Social Responsibility Policy",
+        0.7583916187286377
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 8.2,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.25,
+      "top_seed_score": 0.81,
+      "seed_brittle": false,
+      "relevant_seed_hit": true
+    },
+    "point_coverage": 1.0,
+    "chunk_id_leak": true,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  },
+  {
+    "id": "Q3",
+    "type": "single_hop",
+    "min_hops": 1,
+    "answerable": true,
+    "answer": "The entity must file Form CSR-1 to register with the Central Government for CSR activities. This information is found on page 10 of the report.pdf.",
+    "pages_retrieved": [
+      1,
+      3,
+      4,
+      5,
+      10,
+      13
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "Form CSR-1",
+        0.753320038318634
+      ],
+      [
+        "CSR Registration Number",
+        0.7530006766319275
+      ],
+      [
+        "CSR Rules",
+        0.7324452996253967
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 8.26,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.167,
+      "top_seed_score": 0.753,
+      "seed_brittle": false,
+      "relevant_seed_hit": true
+    },
+    "point_coverage": 1.0,
+    "chunk_id_leak": false,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  },
+  {
+    "id": "Q4",
+    "type": "single_hop",
+    "min_hops": 1,
+    "answerable": true,
+    "answer": "The Chief Financial Officer or the person responsible for financial management certifies that the disbursed CSR funds were utilized as approved. This information is found on page 9 of the report.pdf.",
+    "pages_retrieved": [
+      1,
+      5,
+      6,
+      9,
+      10,
+      11,
+      13
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "Unspent CSR Account",
+        0.7447116374969482
+      ],
+      [
+        "CSR Rules",
+        0.72797691822052
+      ],
+      [
+        "Unspent Corporate Social Responsibility Account",
+        0.7142148613929749
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 8.87,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.143,
+      "top_seed_score": 0.745,
+      "seed_brittle": false,
+      "relevant_seed_hit": false
+    },
+    "point_coverage": 1.0,
+    "chunk_id_leak": false,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  },
+  {
+    "id": "Q5",
+    "type": "multi_hop",
+    "min_hops": 2,
+    "answerable": true,
+    "answer": "The CSR Committee recommends the Annual CSR Action Plan, and it must be approved by the Board of Directors. This is detailed in Chunk 2 and Chunk 5 from report.pdf, Page 9 and Page 3 respectively.",
+    "pages_retrieved": [
+      2,
+      3,
+      4,
+      9,
+      10,
+      11
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "CSR Annual Action Plan",
+        0.8332623839378357
+      ],
+      [
+        "Annual CSR Action Plan",
+        0.831716775894165
+      ],
+      [
+        "CSR Committee",
+        0.759514331817627
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 7.43,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.167,
+      "top_seed_score": 0.833,
+      "seed_brittle": false,
+      "relevant_seed_hit": true
+    },
+    "point_coverage": 0.5,
+    "chunk_id_leak": true,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  },
+  {
+    "id": "Q6",
+    "type": "multi_hop",
+    "min_hops": 2,
+    "answerable": true,
+    "answer": "The professional qualifications required to digitally verify Form CSR-1 are a Chartered Accountant in practice, a Company Secretary in practice, or a Cost Accountant in practice. This information is found on page 10 of the report.pdf.",
+    "pages_retrieved": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      13
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "Form CSR-1",
+        0.7560523152351379
+      ],
+      [
+        "CSR Registration Number",
+        0.695012629032135
+      ],
+      [
+        "CSR Rules",
+        0.6828866600990295
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 6.84,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.125,
+      "top_seed_score": 0.756,
+      "seed_brittle": false,
+      "relevant_seed_hit": true
+    },
+    "point_coverage": 1.0,
+    "chunk_id_leak": false,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  },
+  {
+    "id": "Q7",
+    "type": "multi_hop",
+    "min_hops": 2,
+    "answerable": true,
+    "answer": "A company can route CSR activities through a registered public trust under Section 8 of the Act. The trust must also be registered under Section 12A and approved under Section 80G of the Income Tax Act, 1961. This information is found in [Chunk 2 | report.pdf | Page 10].",
+    "pages_retrieved": [
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "Registered Public Trust",
+        0.8003284931182861
+      ],
+      [
+        "Chartered Accountant",
+        0.7366006374359131
+      ],
+      [
+        "CSR Rules",
+        0.7112148404121399
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 7.54,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.143,
+      "top_seed_score": 0.8,
+      "seed_brittle": false,
+      "relevant_seed_hit": false
+    },
+    "point_coverage": 1.0,
+    "chunk_id_leak": true,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  },
+  {
+    "id": "Q8",
+    "type": "multi_hop",
+    "min_hops": 2,
+    "answerable": true,
+    "answer": "The amendment rules enforced alongside the Companies Amendment Acts of 2019 and 2020 in Version 2 of the policy are the **Companies (Corporate Social Responsibility) Amendment Rules, 2021**. This information is found in Chunk 1 on page 1 of the report.pdf.",
+    "pages_retrieved": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      13
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "Companies (Amendment) Act, 2020",
+        0.8544595241546631
+      ],
+      [
+        "Companies (Amendment) Act, 2019",
+        0.8429685831069946
+      ],
+      [
+        "Companies (Corporate Social Responsibility Policy) Amendment Rules, 2021",
+        0.8079296350479126
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 8.8,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.167,
+      "top_seed_score": 0.854,
+      "seed_brittle": false,
+      "relevant_seed_hit": false
+    },
+    "point_coverage": 0.0,
+    "chunk_id_leak": true,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  },
+  {
+    "id": "Q9",
+    "type": "multi_hop",
+    "min_hops": 2,
+    "answerable": true,
+    "answer": "The minimum track record required for an implementing entity is at least three years in undertaking similar activities. The entity must also be registered under section 12A and approved under section 80G of the Income Tax Act, 1961. This information is found in Chunk 4 on page 10 of the report.pdf.",
+    "pages_retrieved": [
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "Chartered Accountant",
+        0.6390237808227539
+      ],
+      [
+        "Registered Public Trust",
+        0.6388567686080933
+      ],
+      [
+        "Unspent Corporate Social Responsibility Account",
+        0.6282804012298584
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 6.7,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.2,
+      "top_seed_score": 0.639,
+      "seed_brittle": false,
+      "relevant_seed_hit": false
+    },
+    "point_coverage": 1.0,
+    "chunk_id_leak": true,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  },
+  {
+    "id": "Q10",
+    "type": "multi_hop",
+    "min_hops": 1,
+    "answerable": true,
+    "answer": "The Company formalizes a project with an implementing partner through the issuance of a Purchase Order once the CSR Committee approves it. This is mentioned in Chunk 2 on Page 10 of the report.pdf.",
+    "pages_retrieved": [
+      3,
+      6,
+      7,
+      9,
+      10,
+      12
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "CSR Policy",
+        0.7476778030395508
+      ],
+      [
+        "CSR Committee",
+        0.7471813559532166
+      ],
+      [
+        "CSR Rules",
+        0.7187483310699463
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 7.98,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.167,
+      "top_seed_score": 0.748,
+      "seed_brittle": false,
+      "relevant_seed_hit": true
+    },
+    "point_coverage": 0.333,
+    "chunk_id_leak": true,
+    "judge": {
+      "correct": false,
+      "score": 0.5,
+      "missing": [
+        "Agreement",
+        "MOU"
+      ]
+    }
+  },
+  {
+    "id": "Q11",
+    "type": "adversarial_unanswerable",
+    "min_hops": 0,
+    "answerable": false,
+    "answer": "The context provided does not specify the exact budget allocated to the education focus area. However, it does mention that the company is required to allocate at least 2% of the average net profits of the three immediately preceding financial years for its Annual CSR Budget in pursuance of the CSR Policy and the Companies Act, 2013. This budget would cover all focus areas, including education. For specific budget details, additional information from the report would be required.\n\nSource: report.pdf, Page 7",
+    "pages_retrieved": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "CSR Budget",
+        0.6834595203399658
+      ],
+      [
+        "School Infrastructural Activities",
+        0.6828666925430298
+      ],
+      [
+        "Education",
+        0.6654886603355408
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 7.3,
+    "retrieval": {
+      "page_recall": null,
+      "page_precision": 0.0,
+      "top_seed_score": 0.683,
+      "seed_brittle": false,
+      "relevant_seed_hit": null
+    },
+    "point_coverage": 0.333,
+    "chunk_id_leak": false,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  },
+  {
+    "id": "Q12",
+    "type": "adversarial",
+    "min_hops": 1,
+    "answerable": true,
+    "answer": "No, the company cannot contribute to a political party through its CSR funds. According to the provided context, specifically Chunk 9 on page 4, point (iii) states: \n\n\"(iii) contribution of any amount directly or indirectly to any political party under section 182 of the Act;\"\n\nThis indicates that contributing to a political party is not permitted under the company's CSR policy.",
+    "pages_retrieved": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "CSR Budget",
+        0.7007769346237183
+      ],
+      [
+        "Unspent Corporate Social Responsibility Account",
+        0.6970118284225464
+      ],
+      [
+        "CSR Rules",
+        0.6916698217391968
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 7.38,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.143,
+      "top_seed_score": 0.701,
+      "seed_brittle": false,
+      "relevant_seed_hit": null
+    },
+    "point_coverage": 0.667,
+    "chunk_id_leak": true,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  },
+  {
+    "id": "Q13",
+    "type": "thematic_global",
+    "min_hops": 0,
+    "answerable": true,
+    "answer": "The context provided does not explicitly list the main focus areas covered under the CSR policy. However, it does mention that the CSR Policy aims at taking CSR initiatives and activities for the betterment of different segments of the society, communities, and the environment, and promotes a unified approach to CSR by identifying selected causes to work with to ensure a high social impact (Chunk 7, report.pdf | Page 2).\n\nFor specific focus areas, more detailed information would be required from the report.",
+    "pages_retrieved": [
+      2,
+      4,
+      7,
+      9,
+      11
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "CSR Policy",
+        0.8432353734970093
+      ],
+      [
+        "Corporate Social Responsibility Policy",
+        0.7984251379966736
+      ],
+      [
+        "CSR Budget",
+        0.797493577003479
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 8.0,
+    "retrieval": {
+      "page_recall": 1.0,
+      "page_precision": 0.2,
+      "top_seed_score": 0.843,
+      "seed_brittle": false,
+      "relevant_seed_hit": null
+    },
+    "point_coverage": 0.111,
+    "chunk_id_leak": true,
+    "judge": {
+      "correct": true,
+      "score": 0.8,
+      "missing": [
+        "education; healthcare; hunger poverty; disaster; gender equality; environment; heritage culture; sports; armed forces"
+      ]
+    }
+  },
+  {
+    "id": "Q14",
+    "type": "thematic_global",
+    "min_hops": 2,
+    "answerable": true,
+    "answer": "The CSR fund flow from proposal to disbursement in the provided context is as follows:\n\n1. **Proposal Submission**: Individual proposals must align with the CSR Policy of the Company and be in a Project mode, defining activities, time frame, and financial aspects (Chunk 2, Page 9).\n\n2. **Board Consideration**: The Board reviews and approves proposals ensuring they are within the CSR Policy framework (Chunk 3, Page 9).\n\n3. **Fund Allotment**: Once approved, funds are allotted for the proposed CSR activities (Chunk 3, Page 9).\n\n4. **Utilization Verification**: The Board ensures that the funds are utilized for the approved purposes and manner by obtaining a certificate from the Chief Financial Officer or the person responsible for financial management (Chunk 1, Page 9).\n\n5. **Unspent Fund Management**: If funds are not spent:\n   - For ongoing projects, unspent funds must be transferred to a designated special account within 30 days from the end of the financial year and spent within three financial years. If not utilized, it must be transferred to specified funds within 30 days after the third financial year (Chunk 5, Page 6).\n   - For non-ongoing projects, unspent funds must be transferred to specified funds within six months after the financial year closure (Chunk 7, Page 6).\n\nThis process ensures that CSR funds are utilized effectively and any unspent amounts are managed according to the policy and legal requirements.",
+    "pages_retrieved": [
+      5,
+      6,
+      9,
+      11
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "CSR Budget",
+        0.7327902317047119
+      ],
+      [
+        "CSR Rules",
+        0.7195762395858765
+      ],
+      [
+        "Unspent CSR Account",
+        0.6992207765579224
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 10.19,
+    "retrieval": {
+      "page_recall": 0.5,
+      "page_precision": 0.25,
+      "top_seed_score": 0.733,
+      "seed_brittle": false,
+      "relevant_seed_hit": false
+    },
+    "point_coverage": 0.25,
+    "chunk_id_leak": true,
+    "judge": {
+      "correct": true,
+      "score": 0.9,
+      "missing": [
+        "CSR Committee recommendation"
+      ]
+    }
+  },
+  {
+    "id": "Q15",
+    "type": "single_hop",
+    "min_hops": 1,
+    "answerable": true,
+    "answer": "The fund related to river cleaning mentioned for environmental contributions is the **Clean Ganga Fund**. This is specified in the context provided on page 12 of the report.pdf.",
+    "pages_retrieved": [
+      3,
+      5,
+      6,
+      7,
+      8,
+      11
+    ],
+    "source_files": [
+      "report.pdf"
+    ],
+    "linked_entities": [
+      [
+        "Clean Ganga Fund",
+        0.788198709487915
+      ],
+      [
+        "Sanitation & Drinking Water",
+        0.6380100250244141
+      ],
+      [
+        "PM CARES Fund",
+        0.6249538064002991
+      ]
+    ],
+    "chunks_used": 10,
+    "latency_s": 8.91,
+    "retrieval": {
+      "page_recall": 0.0,
+      "page_precision": 0.0,
+      "top_seed_score": 0.788,
+      "seed_brittle": false,
+      "relevant_seed_hit": true
+    },
+    "point_coverage": 1.0,
+    "chunk_id_leak": false,
+    "judge": {
+      "correct": true,
+      "score": 1.0,
+      "missing": []
+    }
+  }
+]

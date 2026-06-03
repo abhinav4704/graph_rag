@@ -1,21 +1,95 @@
 {
   "entities": [
     {
+      "name": "2%",
+      "type": "StatutoryProvision",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00090",
+        "report_00091"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "5%",
+      "type": "StatutoryProvision",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00090",
+        "report_00091"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Agreement",
+      "type": "StatutoryProvision",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
+      ],
+      "page_nos": [
+        10
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Animal Welfare",
+      "type": "FocusArea",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057"
+      ],
+      "page_nos": [
+        7,
+        8,
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
       "name": "Annual Action Plan",
       "type": "Policy",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00017",
-        "chunk_00018",
-        "chunk_00019",
-        "chunk_00020",
-        "chunk_00021"
+        "report_00017",
+        "report_00018",
+        "report_00019",
+        "report_00020",
+        "report_00021"
       ],
       "page_nos": [
         3
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -23,39 +97,110 @@
       "type": "Policy",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00059",
-        "chunk_00060",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063"
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063"
       ],
       "page_nos": [
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
-      "name": "Armed Forces",
-      "type": "BeneficiaryGroup",
+      "name": "Annual Report",
+      "type": "Policy",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089"
       ],
       "page_nos": [
-        7,
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Annual Report on CSR",
+      "type": "Policy",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00090",
+        "report_00091"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Areas Around Office(s)",
+      "type": "Location",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00090",
+        "report_00091"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Areas around its office(s)",
+      "type": "Location",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Armed Forces Welfare",
+      "type": "FocusArea",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
+      ],
+      "page_nos": [
         8,
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -63,68 +208,85 @@
       "type": "Committee",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00017",
-        "chunk_00018",
-        "chunk_00019",
-        "chunk_00020",
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059",
-        "chunk_00060",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063",
-        "chunk_00064",
-        "chunk_00065",
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00074",
-        "chunk_00075",
-        "chunk_00079",
-        "chunk_00080",
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083",
-        "chunk_00084",
-        "chunk_00085",
-        "chunk_00086",
-        "chunk_00087",
-        "chunk_00088",
-        "chunk_00089",
-        "chunk_00099",
-        "chunk_00100",
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105",
-        "chunk_00106",
-        "chunk_00107"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00017",
+        "report_00018",
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00028",
+        "report_00029",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063",
+        "report_00064",
+        "report_00065",
+        "report_00066",
+        "report_00067",
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00072",
+        "report_00073",
+        "report_00079",
+        "report_00080",
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00084",
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00093",
+        "report_00094",
+        "report_00095",
+        "report_00096",
+        "report_00097",
+        "report_00098",
+        "report_00099",
+        "report_00100",
+        "report_00101",
+        "report_00102",
+        "report_00103",
+        "report_00104",
+        "report_00105"
       ],
       "page_nos": [
         1,
         2,
         3,
         4,
+        6,
+        7,
         8,
         9,
         10,
@@ -133,7 +295,26 @@
         13
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Board of the Company",
+      "type": "Committee",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
+      ],
+      "page_nos": [
+        12,
+        13
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -141,21 +322,53 @@
       "type": "Policy",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00015",
-        "chunk_00016",
-        "chunk_00017",
-        "chunk_00018",
-        "chunk_00019",
-        "chunk_00020",
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023"
+        "report_00015",
+        "report_00016",
+        "report_00017",
+        "report_00018",
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00061",
+        "report_00062",
+        "report_00063",
+        "report_00064",
+        "report_00065",
+        "report_00083",
+        "report_00084",
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089"
       ],
       "page_nos": [
-        3
+        3,
+        9,
+        11
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "CSR Budget",
+      "type": "Fund",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00061",
+        "report_00062",
+        "report_00063",
+        "report_00064",
+        "report_00065"
+      ],
+      "page_nos": [
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -163,83 +376,84 @@
       "type": "Committee",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011",
-        "chunk_00015",
-        "chunk_00016",
-        "chunk_00017",
-        "chunk_00018",
-        "chunk_00019",
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059",
-        "chunk_00060",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063",
-        "chunk_00064",
-        "chunk_00065",
-        "chunk_00066",
-        "chunk_00067",
-        "chunk_00068",
-        "chunk_00069",
-        "chunk_00070",
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00074",
-        "chunk_00075",
-        "chunk_00076",
-        "chunk_00077",
-        "chunk_00078",
-        "chunk_00079",
-        "chunk_00080",
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083",
-        "chunk_00084",
-        "chunk_00085",
-        "chunk_00086",
-        "chunk_00087",
-        "chunk_00088",
-        "chunk_00089",
-        "chunk_00090",
-        "chunk_00091",
-        "chunk_00093",
-        "chunk_00094",
-        "chunk_00095",
-        "chunk_00096",
-        "chunk_00097",
-        "chunk_00098",
-        "chunk_00099",
-        "chunk_00100",
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105",
-        "chunk_00106",
-        "chunk_00107"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00015",
+        "report_00016",
+        "report_00017",
+        "report_00018",
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00028",
+        "report_00029",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063",
+        "report_00064",
+        "report_00065",
+        "report_00066",
+        "report_00067",
+        "report_00068",
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00072",
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077",
+        "report_00078",
+        "report_00079",
+        "report_00080",
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00084",
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00090",
+        "report_00091",
+        "report_00093",
+        "report_00094",
+        "report_00095",
+        "report_00096",
+        "report_00097",
+        "report_00098",
+        "report_00099",
+        "report_00100",
+        "report_00101",
+        "report_00102",
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
       ],
       "page_nos": [
         1,
@@ -254,148 +468,203 @@
         13
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "CSR Policy",
       "type": "Policy",
       "aliases": [
-        "CSR Projects",
-        "CSR policy"
+        "CSR Projects"
       ],
       "chunk_ids": [
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031",
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035",
-        "chunk_00036",
-        "chunk_00037",
-        "chunk_00038",
-        "chunk_00039",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063",
-        "chunk_00064",
-        "chunk_00065",
-        "chunk_00066",
-        "chunk_00067",
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00074",
-        "chunk_00075",
-        "chunk_00076",
-        "chunk_00077",
-        "chunk_00078",
-        "chunk_00079",
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083",
-        "chunk_00084",
-        "chunk_00085",
-        "chunk_00086",
-        "chunk_00087",
-        "chunk_00088",
-        "chunk_00089",
-        "chunk_00090",
-        "chunk_00091",
-        "chunk_00097",
-        "chunk_00098",
-        "chunk_00099",
-        "chunk_00100",
-        "chunk_00101"
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00028",
+        "report_00029",
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00036",
+        "report_00037",
+        "report_00038",
+        "report_00039",
+        "report_00061",
+        "report_00062",
+        "report_00063",
+        "report_00064",
+        "report_00065",
+        "report_00066",
+        "report_00067",
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00084",
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00090",
+        "report_00091",
+        "report_00095",
+        "report_00096",
+        "report_00097",
+        "report_00098",
+        "report_00099",
+        "report_00100",
+        "report_00101"
       ],
       "page_nos": [
         4,
         5,
         9,
-        10,
         11,
         12
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "CSR Registration Number",
+      "type": "StatutoryProvision",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
+      ],
+      "page_nos": [
+        10
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "CSR Rules",
-      "type": "Regulation",
+      "type": "StatutoryProvision",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059",
-        "chunk_00060",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063"
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063"
       ],
       "page_nos": [
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "CSR annual budget",
+      "type": "Fund",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063"
+      ],
+      "page_nos": [
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Central Government",
+      "type": "Organization",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00072",
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
+      ],
+      "page_nos": [
+        10
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Chartered Accountant",
+      "type": "Role",
+      "aliases": [
+        "Companies Act",
+        "Cost Accountant"
+      ],
+      "chunk_ids": [
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
+      ],
+      "page_nos": [
+        6,
+        7,
+        10
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "Chief Financial Officer",
       "type": "Role",
-      "aliases": [
-        "CFO"
-      ],
+      "aliases": [],
       "chunk_ids": [
-        "chunk_00059",
-        "chunk_00060",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063",
-        "chunk_00064",
-        "chunk_00065",
-        "chunk_00066",
-        "chunk_00067",
-        "chunk_00095",
-        "chunk_00096",
-        "chunk_00097",
-        "chunk_00098",
-        "chunk_00099",
-        "chunk_00100",
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103"
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063",
+        "report_00064",
+        "report_00065",
+        "report_00066",
+        "report_00067",
+        "report_00095",
+        "report_00096",
+        "report_00097",
+        "report_00098",
+        "report_00099",
+        "report_00100",
+        "report_00101",
+        "report_00102",
+        "report_00103"
       ],
       "page_nos": [
         9,
         12
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "name": "Children",
-      "type": "BeneficiaryGroup",
-      "aliases": [],
-      "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -403,24 +672,24 @@
       "type": "Fund",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         6,
@@ -429,7 +698,7 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -437,24 +706,22 @@
       "type": "Regulation",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011",
-        "chunk_00012",
-        "chunk_00013",
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029"
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00012",
+        "report_00013",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00028",
+        "report_00029"
       ],
       "page_nos": [
         2,
@@ -462,7 +729,7 @@
         4
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -470,20 +737,20 @@
       "type": "Regulation",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
       ],
       "page_nos": [
         1,
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -491,20 +758,20 @@
       "type": "Regulation",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
       ],
       "page_nos": [
         1,
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -512,19 +779,19 @@
       "type": "Regulation",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011"
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011"
       ],
       "page_nos": [
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -532,19 +799,19 @@
       "type": "Regulation",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011"
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011"
       ],
       "page_nos": [
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -552,20 +819,20 @@
       "type": "Regulation",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
       ],
       "page_nos": [
         1,
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -573,53 +840,22 @@
       "type": "Regulation",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035",
-        "chunk_00036",
-        "chunk_00037"
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00036",
+        "report_00037"
       ],
       "page_nos": [
         4,
         5
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "name": "Companies Act",
-      "type": "Regulation",
-      "aliases": [],
-      "chunk_ids": [
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031",
-        "chunk_00069",
-        "chunk_00070",
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105",
-        "chunk_00106",
-        "chunk_00107"
-      ],
-      "page_nos": [
-        4,
-        10,
-        12,
-        13
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -627,170 +863,84 @@
       "type": "Regulation",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011",
-        "chunk_00012",
-        "chunk_00013",
-        "chunk_00014",
-        "chunk_00015",
-        "chunk_00016",
-        "chunk_00017",
-        "chunk_00018",
-        "chunk_00019",
-        "chunk_00020",
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035",
-        "chunk_00036",
-        "chunk_00037",
-        "chunk_00038",
-        "chunk_00039",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00050",
-        "chunk_00051",
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00074",
-        "chunk_00075",
-        "chunk_00097",
-        "chunk_00098",
-        "chunk_00099",
-        "chunk_00100",
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105"
-      ],
-      "page_nos": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        10,
-        12,
-        13
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "name": "Corporate Social Responsibility Policy",
-      "type": "Policy",
-      "aliases": [],
-      "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011",
-        "chunk_00012",
-        "chunk_00013",
-        "chunk_00014",
-        "chunk_00015",
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035",
-        "chunk_00037",
-        "chunk_00038",
-        "chunk_00039",
-        "chunk_00040",
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00050",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059",
-        "chunk_00065",
-        "chunk_00066",
-        "chunk_00067",
-        "chunk_00068",
-        "chunk_00069",
-        "chunk_00070",
-        "chunk_00071",
-        "chunk_00077",
-        "chunk_00078",
-        "chunk_00079",
-        "chunk_00080",
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083",
-        "chunk_00091",
-        "chunk_00092",
-        "chunk_00093",
-        "chunk_00094",
-        "chunk_00095",
-        "chunk_00096",
-        "chunk_00097",
-        "chunk_00098",
-        "chunk_00099",
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105",
-        "chunk_00106",
-        "chunk_00107"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00012",
+        "report_00013",
+        "report_00014",
+        "report_00015",
+        "report_00016",
+        "report_00017",
+        "report_00018",
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00036",
+        "report_00037",
+        "report_00038",
+        "report_00039",
+        "report_00040",
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00072",
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077",
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00090",
+        "report_00091",
+        "report_00099",
+        "report_00100",
+        "report_00101",
+        "report_00102",
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
       ],
       "page_nos": [
         1,
@@ -808,27 +958,187 @@
         13
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
-      "name": "Differently Abled",
-      "type": "BeneficiaryGroup",
+      "name": "Company Secretary",
+      "type": "Role",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
       ],
       "page_nos": [
-        7,
-        8,
-        9
+        10
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Corporate Social Responsibility",
+      "type": "Policy",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00017",
+        "report_00018",
+        "report_00019",
+        "report_00020",
+        "report_00021"
+      ],
+      "page_nos": [
+        3
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Corporate Social Responsibility Committee",
+      "type": "Committee",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025"
+      ],
+      "page_nos": [
+        3,
+        4
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Corporate Social Responsibility Policy",
+      "type": "Policy",
+      "aliases": [
+        "Corporate Social Responsibility Programme",
+        "Corporate Social Responsibility Project"
+      ],
+      "chunk_ids": [
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00012",
+        "report_00013",
+        "report_00014",
+        "report_00015",
+        "report_00016",
+        "report_00017",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00037",
+        "report_00038",
+        "report_00039",
+        "report_00040",
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00065",
+        "report_00066",
+        "report_00067",
+        "report_00068",
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00077",
+        "report_00078",
+        "report_00079",
+        "report_00080",
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00091",
+        "report_00092",
+        "report_00093",
+        "report_00094",
+        "report_00095",
+        "report_00096",
+        "report_00097",
+        "report_00101",
+        "report_00102",
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
+      ],
+      "page_nos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Customers",
+      "type": "Location",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00090",
+        "report_00091"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -836,30 +1146,29 @@
       "type": "FocusArea",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         3,
-        4,
         7,
         8,
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -867,17 +1176,17 @@
       "type": "FocusArea",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00049",
-        "chunk_00050",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -885,27 +1194,7 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "name": "Elderly",
-      "type": "BeneficiaryGroup",
-      "aliases": [],
-      "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -913,15 +1202,13 @@
       "type": "FocusArea",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -929,27 +1216,25 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "Form CSR-1",
-      "type": "Regulation",
+      "type": "StatutoryProvision",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00074",
-        "chunk_00075",
-        "chunk_00076",
-        "chunk_00077"
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
       ],
       "page_nos": [
         10
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -957,15 +1242,13 @@
       "type": "FocusArea",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -973,7 +1256,25 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Health Awareness Camps",
+      "type": "Project",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -981,17 +1282,15 @@
       "type": "FocusArea",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00049",
-        "chunk_00050",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -999,7 +1298,7 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1007,15 +1306,15 @@
       "type": "FocusArea",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -1023,7 +1322,7 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1031,21 +1330,95 @@
       "type": "Regulation",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00069",
-        "chunk_00070",
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00074",
-        "chunk_00075",
-        "chunk_00076",
-        "chunk_00077"
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00072",
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
       ],
       "page_nos": [
         10
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "India",
+      "type": "Location",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
+      ],
+      "page_nos": [
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Local Area",
+      "type": "Location",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00090",
+        "report_00091"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Local Population",
+      "type": "BeneficiaryGroup",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00013",
+        "report_00014",
+        "report_00015",
+        "report_00016",
+        "report_00017"
+      ],
+      "page_nos": [
+        3
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "MOU",
+      "type": "StatutoryProvision",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
+      ],
+      "page_nos": [
+        10
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1053,53 +1426,90 @@
       "type": "Committee",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00083",
-        "chunk_00084",
-        "chunk_00085",
-        "chunk_00086",
-        "chunk_00087"
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00084",
+        "report_00085",
+        "report_00086",
+        "report_00087"
       ],
       "page_nos": [
         11
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "Net Profits",
-      "type": "Regulation",
+      "type": "StatutoryProvision",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031"
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033"
       ],
       "page_nos": [
-        4
+        4,
+        5
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "Ongoing Project",
       "type": "Project",
-      "aliases": [],
+      "aliases": [
+        "Ongoing Projects"
+      ],
       "chunk_ids": [
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031"
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00089",
+        "report_00090",
+        "report_00091",
+        "report_00092",
+        "report_00093"
       ],
       "page_nos": [
-        4
+        4,
+        5,
+        6,
+        7,
+        11
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Operations",
+      "type": "Location",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00090",
+        "report_00091"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1107,22 +1517,22 @@
       "type": "Fund",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049"
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049"
       ],
       "page_nos": [
         6,
         7
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1130,15 +1540,13 @@
       "type": "FocusArea",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057"
       ],
       "page_nos": [
         7,
@@ -1146,7 +1554,25 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Primary Health Care Centres",
+      "type": "Project",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1154,88 +1580,156 @@
       "type": "Fund",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049"
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049"
       ],
       "page_nos": [
         6,
         7
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "Prime Minister’s National Relief Fund",
       "type": "Fund",
+      "aliases": [
+        "Prime Minister's National Relief Fund"
+      ],
+      "chunk_ids": [
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
+      ],
+      "page_nos": [
+        7,
+        8,
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Purchase Order",
+      "type": "StatutoryProvision",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
       ],
       "page_nos": [
-        7,
-        8,
-        9
+        10
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
-      "name": "Rural Development",
-      "type": "FocusArea",
-      "aliases": [
-        "Research & Development"
-      ],
+      "name": "Quality Primary Education",
+      "type": "Project",
+      "aliases": [],
       "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
       ],
       "page_nos": [
-        7,
-        8,
-        9
+        7
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
-      "name": "SID",
+      "name": "Registered Public Trust",
       "type": "Organization",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011"
+        "report_00035",
+        "report_00036",
+        "report_00037",
+        "report_00038",
+        "report_00039",
+        "report_00040",
+        "report_00041"
       ],
       "page_nos": [
-        2
+        5,
+        6
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Registered Society",
+      "type": "Organization",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00035",
+        "report_00036",
+        "report_00037",
+        "report_00038",
+        "report_00039",
+        "report_00040",
+        "report_00041"
+      ],
+      "page_nos": [
+        5,
+        6
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Research & Development",
+      "type": "FocusArea",
+      "aliases": [
+        "Rural Development"
+      ],
+      "chunk_ids": [
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
+      ],
+      "page_nos": [
+        3,
+        7,
+        8,
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1243,38 +1737,55 @@
       "type": "Policy",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009"
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
       ],
       "page_nos": [
-        1,
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "STEM",
+      "type": "Project",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "Sanitation & Drinking Water",
       "type": "FocusArea",
-      "aliases": [],
+      "aliases": [
+        "Safe Drinking Water"
+      ],
       "chunk_ids": [
-        "chunk_00049",
-        "chunk_00050",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -1282,7 +1793,25 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Sanitation & Hygiene",
+      "type": "Project",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1290,56 +1819,62 @@
       "type": "StatutoryProvision",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011",
-        "chunk_00019",
-        "chunk_00020",
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035",
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00050",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059",
-        "chunk_00060",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063",
-        "chunk_00079",
-        "chunk_00080",
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083",
-        "chunk_00084",
-        "chunk_00085"
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00036",
+        "report_00037",
+        "report_00038",
+        "report_00039",
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063",
+        "report_00079",
+        "report_00080",
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00084",
+        "report_00085",
+        "report_00086",
+        "report_00087"
       ],
       "page_nos": [
         2,
@@ -1354,41 +1889,25 @@
         11
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "Scheduled Castes",
       "type": "BeneficiaryGroup",
-      "aliases": [
-        "Senior Citizens"
-      ],
+      "aliases": [],
       "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047"
       ],
       "page_nos": [
-        6,
-        7,
-        8,
-        9
+        6
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1396,31 +1915,53 @@
       "type": "BeneficiaryGroup",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047"
       ],
       "page_nos": [
-        6,
-        7,
-        8,
-        9
+        6
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "School Infrastructural Activities",
+      "type": "Project",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "School Uniforms, Books, Stationery, Meals, Journals, Computers, Equipments",
+      "type": "Project",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1432,41 +1973,145 @@
         "Section 198"
       ],
       "chunk_ids": [
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011",
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033",
-        "chunk_00069",
-        "chunk_00070",
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105"
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00012",
+        "report_00013",
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00072",
+        "report_00073",
+        "report_00087",
+        "report_00088",
+        "report_00089",
+        "report_00090",
+        "report_00091",
+        "report_00099",
+        "report_00100",
+        "report_00101",
+        "report_00102",
+        "report_00103",
+        "report_00104",
+        "report_00105"
       ],
       "page_nos": [
         2,
+        3,
         4,
         5,
+        6,
+        7,
         10,
+        11,
         12,
         13
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Section 135 of the Act",
+      "type": "StatutoryProvision",
+      "aliases": [
+        "Section 182 of the Act"
+      ],
+      "chunk_ids": [
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00028",
+        "report_00029"
+      ],
+      "page_nos": [
+        4
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Section 182 of the Companies Act, 2013",
+      "type": "StatutoryProvision",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
+      ],
+      "page_nos": [
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Section 2",
+      "type": "StatutoryProvision",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00012",
+        "report_00013"
+      ],
+      "page_nos": [
+        2,
+        3
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Section 2 of the Code on Wages, 2019",
+      "type": "StatutoryProvision",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
+      ],
+      "page_nos": [
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1474,20 +2119,18 @@
       "type": "StatutoryProvision",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033"
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033"
       ],
       "page_nos": [
         4,
         5
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1497,16 +2140,16 @@
         "Section 80G"
       ],
       "chunk_ids": [
-        "chunk_00037",
-        "chunk_00038",
-        "chunk_00039",
-        "chunk_00040",
-        "chunk_00041",
-        "chunk_00069",
-        "chunk_00070",
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073"
+        "report_00037",
+        "report_00038",
+        "report_00039",
+        "report_00040",
+        "report_00041",
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00072",
+        "report_00073"
       ],
       "page_nos": [
         5,
@@ -1514,7 +2157,61 @@
         10
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Section 8 of the Act",
+      "type": "StatutoryProvision",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00035",
+        "report_00036",
+        "report_00037",
+        "report_00038",
+        "report_00039"
+      ],
+      "page_nos": [
+        5
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Shareholders",
+      "type": "BeneficiaryGroup",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Socially Disadvantaged",
+      "type": "BeneficiaryGroup",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
+      ],
+      "page_nos": [
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1522,88 +2219,88 @@
       "type": "Organization",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011",
-        "chunk_00012",
-        "chunk_00013",
-        "chunk_00014",
-        "chunk_00015",
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035",
-        "chunk_00037",
-        "chunk_00038",
-        "chunk_00039",
-        "chunk_00040",
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00050",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059",
-        "chunk_00065",
-        "chunk_00066",
-        "chunk_00067",
-        "chunk_00068",
-        "chunk_00069",
-        "chunk_00070",
-        "chunk_00071",
-        "chunk_00077",
-        "chunk_00078",
-        "chunk_00079",
-        "chunk_00080",
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083",
-        "chunk_00091",
-        "chunk_00092",
-        "chunk_00093",
-        "chunk_00094",
-        "chunk_00095",
-        "chunk_00096",
-        "chunk_00097",
-        "chunk_00098",
-        "chunk_00099",
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105",
-        "chunk_00106",
-        "chunk_00107"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00012",
+        "report_00013",
+        "report_00014",
+        "report_00015",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00037",
+        "report_00038",
+        "report_00039",
+        "report_00040",
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00065",
+        "report_00066",
+        "report_00067",
+        "report_00068",
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00077",
+        "report_00078",
+        "report_00079",
+        "report_00080",
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00091",
+        "report_00092",
+        "report_00093",
+        "report_00094",
+        "report_00095",
+        "report_00096",
+        "report_00097",
+        "report_00098",
+        "report_00099",
+        "report_00101",
+        "report_00102",
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
       ],
       "page_nos": [
         1,
@@ -1621,7 +2318,26 @@
         13
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Sony India Private Limited CSR Policy",
+      "type": "Policy",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
+      ],
+      "page_nos": [
+        1,
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1629,15 +2345,13 @@
       "type": "FocusArea",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -1645,7 +2359,29 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "State Government",
+      "type": "Organization",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00072",
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
+      ],
+      "page_nos": [
+        10
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1655,23 +2391,23 @@
         "Swach Bharat Kosh"
       ],
       "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00050",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057"
       ],
       "page_nos": [
         6,
@@ -1680,189 +2416,243 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Unspent CSR Account",
+      "type": "Fund",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00036",
+        "report_00037",
+        "report_00038",
+        "report_00039"
+      ],
+      "page_nos": [
+        4,
+        5
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "Unspent Corporate Social Responsibility Account",
       "type": "Fund",
-      "aliases": [],
+      "aliases": [
+        "UCSRA"
+      ],
       "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049"
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
       ],
       "page_nos": [
         6,
         7
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "name": "Vision Care",
+      "type": "Project",
+      "aliases": [],
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "minorities",
       "type": "BeneficiaryGroup",
-      "aliases": [
-        "Minorities"
-      ],
+      "aliases": [],
       "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047"
       ],
       "page_nos": [
-        6,
-        7,
-        8,
-        9
+        6
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "other backward classes",
       "type": "BeneficiaryGroup",
-      "aliases": [
-        "Other Backward Classes"
-      ],
-      "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
-      ],
-      "page_nos": [
-        6,
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "name": "self-help groups",
-      "type": "BeneficiaryGroup",
       "aliases": [],
       "chunk_ids": [
-        "chunk_00039",
-        "chunk_00040",
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043"
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047"
       ],
       "page_nos": [
-        5,
         6
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "name": "women",
       "type": "BeneficiaryGroup",
-      "aliases": [
-        "Women"
-      ],
+      "aliases": [],
       "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047"
       ],
       "page_nos": [
-        6,
-        7,
-        8,
-        9
+        6
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     }
   ],
   "relationships": [
     {
       "source": "Annual CSR Action Plan",
-      "relationship": "responsible_for",
-      "target": "CSR Committee",
+      "relationship": "allocates_budget_to",
+      "target": "CSR annual budget",
       "chunk_ids": [
-        "chunk_00059",
-        "chunk_00060",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063"
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063"
       ],
       "page_nos": [
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Annual CSR Action Plan",
-      "relationship": "submitted_to",
-      "target": "Board of Directors",
+      "relationship": "complies_with",
+      "target": "CSR Rules",
       "chunk_ids": [
-        "chunk_00059",
-        "chunk_00060",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063"
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063"
       ],
       "page_nos": [
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Annual CSR Action Plan",
+      "relationship": "complies_with",
+      "target": "Schedule VII",
+      "chunk_ids": [
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063"
+      ],
+      "page_nos": [
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Annual CSR Action Plan",
+      "relationship": "governed_by",
+      "target": "Board of Directors",
+      "chunk_ids": [
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063"
+      ],
+      "page_nos": [
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Annual CSR Action Plan",
+      "relationship": "has_committee",
+      "target": "CSR Committee",
+      "chunk_ids": [
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063"
+      ],
+      "page_nos": [
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Annual Report",
+      "relationship": "benefits",
+      "target": "Shareholders",
+      "chunk_ids": [
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1870,17 +2660,43 @@
       "relationship": "approves",
       "target": "Annual CSR Action Plan",
       "chunk_ids": [
-        "chunk_00059",
-        "chunk_00060",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063"
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061"
       ],
       "page_nos": [
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Board of Directors",
+      "relationship": "approves",
+      "target": "CSR Annual Action Plan",
+      "chunk_ids": [
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00083",
+        "report_00084",
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089"
+      ],
+      "page_nos": [
+        3,
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -1888,180 +2704,274 @@
       "relationship": "approves",
       "target": "CSR Policy",
       "chunk_ids": [
-        "chunk_00085",
-        "chunk_00086",
-        "chunk_00087",
-        "chunk_00088",
-        "chunk_00089"
+        "report_00083",
+        "report_00084",
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089"
       ],
       "page_nos": [
         11
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Board of Directors",
-      "relationship": "communicates",
-      "target": "CSR Committee",
+      "relationship": "approves",
+      "target": "CSR annual budget",
       "chunk_ids": [
-        "chunk_00059",
-        "chunk_00060",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063"
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061"
       ],
       "page_nos": [
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Board of Directors",
       "relationship": "governed_by",
-      "target": "CSR Committee",
+      "target": "Corporate Social Responsibility",
       "chunk_ids": [
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00074",
-        "chunk_00075"
-      ],
-      "page_nos": [
-        10
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Board of Directors",
-      "relationship": "governed_under",
-      "target": "Companies Act, 2013",
-      "chunk_ids": [
-        "chunk_00099",
-        "chunk_00100",
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103"
-      ],
-      "page_nos": [
-        12
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Board of Directors",
-      "relationship": "has_committee",
-      "target": "CSR Committee",
-      "chunk_ids": [
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063",
-        "chunk_00064",
-        "chunk_00065"
-      ],
-      "page_nos": [
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Board of Directors",
-      "relationship": "recommended_by",
-      "target": "CSR Committee",
-      "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005"
-      ],
-      "page_nos": [
-        1,
-        2
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Board of Directors",
-      "relationship": "responsible_for",
-      "target": "CSR Committee",
-      "chunk_ids": [
-        "chunk_00083",
-        "chunk_00084",
-        "chunk_00085",
-        "chunk_00086",
-        "chunk_00087"
-      ],
-      "page_nos": [
-        11
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Board of Directors",
-      "relationship": "responsible_for",
-      "target": "CSR Policy",
-      "chunk_ids": [
-        "chunk_00083",
-        "chunk_00084",
-        "chunk_00085",
-        "chunk_00086",
-        "chunk_00087"
-      ],
-      "page_nos": [
-        11
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Board of Directors",
-      "relationship": "responsible_for",
-      "target": "Chief Financial Officer",
-      "chunk_ids": [
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063",
-        "chunk_00064",
-        "chunk_00065"
-      ],
-      "page_nos": [
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "CSR Annual Action Plan",
-      "relationship": "governed_by",
-      "target": "CSR Committee",
-      "chunk_ids": [
-        "chunk_00015",
-        "chunk_00016",
-        "chunk_00017",
-        "chunk_00018",
-        "chunk_00019"
+        "report_00017",
+        "report_00018",
+        "report_00019",
+        "report_00020",
+        "report_00021"
       ],
       "page_nos": [
         3
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Board of Directors",
+      "relationship": "headed_by",
+      "target": "Chief Financial Officer",
+      "chunk_ids": [
+        "report_00059",
+        "report_00060",
+        "report_00061",
+        "report_00062",
+        "report_00063"
+      ],
+      "page_nos": [
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Board of Directors",
+      "relationship": "responsible_for",
+      "target": "CSR Committee",
+      "chunk_ids": [
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00084",
+        "report_00085"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Board of Directors",
+      "relationship": "reviews",
+      "target": "CSR Committee",
+      "chunk_ids": [
+        "report_00097",
+        "report_00098",
+        "report_00099",
+        "report_00100",
+        "report_00101"
+      ],
+      "page_nos": [
+        12
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Board of Directors",
+      "relationship": "reviews",
+      "target": "CSR Policy",
+      "chunk_ids": [
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Board of Directors",
+      "relationship": "submits",
+      "target": "Annual Report",
+      "chunk_ids": [
+        "report_00085",
+        "report_00086",
+        "report_00087",
+        "report_00088",
+        "report_00089"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Board of the Company",
+      "relationship": "discloses",
+      "target": "CSR Committee",
+      "chunk_ids": [
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
+      ],
+      "page_nos": [
+        12,
+        13
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Board of the Company",
+      "relationship": "discloses",
+      "target": "Corporate Social Responsibility Policy",
+      "chunk_ids": [
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
+      ],
+      "page_nos": [
+        12,
+        13
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Board of the Company",
+      "relationship": "responsible_for",
+      "target": "CSR Committee",
+      "chunk_ids": [
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
+      ],
+      "page_nos": [
+        12,
+        13
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Annual Action Plan",
+      "relationship": "complies_with",
+      "target": "Companies Act, 2013",
+      "chunk_ids": [
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023"
+      ],
+      "page_nos": [
+        3
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Annual Action Plan",
+      "relationship": "complies_with",
+      "target": "Schedule VII",
+      "chunk_ids": [
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023"
+      ],
+      "page_nos": [
+        3
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Annual Action Plan",
+      "relationship": "complies_with",
+      "target": "Section 135",
+      "chunk_ids": [
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023"
+      ],
+      "page_nos": [
+        3
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Annual Action Plan",
+      "relationship": "defined_in",
+      "target": "CSR Committee",
+      "chunk_ids": [
+        "report_00015",
+        "report_00016",
+        "report_00017",
+        "report_00018",
+        "report_00019"
+      ],
+      "page_nos": [
+        3
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -2069,19 +2979,17 @@
       "relationship": "placed_before",
       "target": "Board of Directors",
       "chunk_ids": [
-        "chunk_00017",
-        "chunk_00018",
-        "chunk_00019",
-        "chunk_00020",
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023"
+        "report_00017",
+        "report_00018",
+        "report_00019",
+        "report_00020",
+        "report_00021"
       ],
       "page_nos": [
         3
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -2089,53 +2997,92 @@
       "relationship": "authorizes",
       "target": "Management Committee",
       "chunk_ids": [
-        "chunk_00083",
-        "chunk_00084",
-        "chunk_00085",
-        "chunk_00086",
-        "chunk_00087"
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00084",
+        "report_00085",
+        "report_00086",
+        "report_00087"
       ],
       "page_nos": [
         11
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Committee",
+      "relationship": "complies_with",
+      "target": "Schedule VII",
+      "chunk_ids": [
+        "report_00079",
+        "report_00080",
+        "report_00081",
+        "report_00082",
+        "report_00083"
+      ],
+      "page_nos": [
+        10,
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Committee",
+      "relationship": "constituted_by",
+      "target": "Board of Directors",
+      "chunk_ids": [
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00028",
+        "report_00029"
+      ],
+      "page_nos": [
+        4
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "CSR Committee",
       "relationship": "defined_in",
-      "target": "Schedule VII",
+      "target": "Section 135 of the Act",
       "chunk_ids": [
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083",
-        "chunk_00084",
-        "chunk_00085"
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00028",
+        "report_00029"
+      ],
+      "page_nos": [
+        4
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Committee",
+      "relationship": "formulates",
+      "target": "CSR Policy",
+      "chunk_ids": [
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00084",
+        "report_00085"
       ],
       "page_nos": [
         11
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "CSR Committee",
-      "relationship": "evaluates",
-      "target": "CSR Policy",
-      "chunk_ids": [
-        "chunk_00063",
-        "chunk_00064",
-        "chunk_00065",
-        "chunk_00066",
-        "chunk_00067"
-      ],
-      "page_nos": [
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -2143,90 +3090,69 @@
       "relationship": "governed_by",
       "target": "Board of Directors",
       "chunk_ids": [
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029",
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083",
-        "chunk_00084",
-        "chunk_00085"
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00079",
+        "report_00080",
+        "report_00081",
+        "report_00082",
+        "report_00083"
       ],
       "page_nos": [
         3,
         4,
+        10,
         11
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "CSR Committee",
-      "relationship": "governed_by",
+      "relationship": "governs",
       "target": "Corporate Social Responsibility Policy",
       "chunk_ids": [
-        "chunk_00093",
-        "chunk_00094",
-        "chunk_00095",
-        "chunk_00096",
-        "chunk_00097"
+        "report_00065",
+        "report_00066",
+        "report_00067",
+        "report_00068",
+        "report_00069"
+      ],
+      "page_nos": [
+        9,
+        10
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Committee",
+      "relationship": "implements",
+      "target": "Corporate Social Responsibility Policy",
+      "chunk_ids": [
+        "report_00093",
+        "report_00094",
+        "report_00095",
+        "report_00096",
+        "report_00097",
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
       ],
       "page_nos": [
         11,
-        12
+        12,
+        13
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "CSR Committee",
-      "relationship": "governed_by",
-      "target": "Schedule VII",
-      "chunk_ids": [
-        "chunk_00079",
-        "chunk_00080",
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083"
-      ],
-      "page_nos": [
-        10,
-        11
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "CSR Committee",
-      "relationship": "headed_by",
-      "target": "Board of Directors",
-      "chunk_ids": [
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059",
-        "chunk_00079",
-        "chunk_00080",
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083"
-      ],
-      "page_nos": [
-        8,
-        9,
-        10,
-        11
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -2234,17 +3160,37 @@
       "relationship": "monitors",
       "target": "CSR Policy",
       "chunk_ids": [
-        "chunk_00097",
-        "chunk_00098",
-        "chunk_00099",
-        "chunk_00100",
-        "chunk_00101"
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00084",
+        "report_00085",
+        "report_00086",
+        "report_00087"
       ],
       "page_nos": [
-        12
+        11
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Committee",
+      "relationship": "recommends",
+      "target": "Annual CSR Action Plan",
+      "chunk_ids": [
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061"
+      ],
+      "page_nos": [
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -2252,274 +3198,156 @@
       "relationship": "recommends",
       "target": "Board of Directors",
       "chunk_ids": [
-        "chunk_00059",
-        "chunk_00060",
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063"
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00084",
+        "report_00085"
+      ],
+      "page_nos": [
+        11
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Committee",
+      "relationship": "recommends",
+      "target": "CSR Annual Action Plan",
+      "chunk_ids": [
+        "report_00015",
+        "report_00016",
+        "report_00017",
+        "report_00018",
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00061",
+        "report_00062",
+        "report_00063",
+        "report_00064",
+        "report_00065"
+      ],
+      "page_nos": [
+        3,
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Committee",
+      "relationship": "recommends",
+      "target": "CSR annual budget",
+      "chunk_ids": [
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00060",
+        "report_00061"
       ],
       "page_nos": [
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "CSR Committee",
-      "relationship": "responsible_for",
-      "target": "CSR Policy",
+      "relationship": "recommends_to",
+      "target": "Board of Directors",
       "chunk_ids": [
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00074",
-        "chunk_00075",
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083",
-        "chunk_00084",
-        "chunk_00085",
-        "chunk_00097",
-        "chunk_00098",
-        "chunk_00099",
-        "chunk_00100",
-        "chunk_00101"
-      ],
-      "page_nos": [
-        10,
-        11,
-        12
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "CSR Committee",
-      "relationship": "responsible_for",
-      "target": "Corporate Social Responsibility Policy",
-      "chunk_ids": [
-        "chunk_00079",
-        "chunk_00080",
-        "chunk_00081",
-        "chunk_00082",
-        "chunk_00083",
-        "chunk_00095",
-        "chunk_00096",
-        "chunk_00097",
-        "chunk_00098",
-        "chunk_00099"
-      ],
-      "page_nos": [
-        10,
-        11,
-        12
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "CSR Committee",
-      "relationship": "responsible_for",
-      "target": "Schedule VII",
-      "chunk_ids": [
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         8,
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "CSR Committee",
+      "relationship": "reports_to",
+      "target": "Board of Directors",
+      "chunk_ids": [
+        "report_00097",
+        "report_00098",
+        "report_00099",
+        "report_00100",
+        "report_00101",
+        "report_00102",
+        "report_00103"
+      ],
+      "page_nos": [
+        12
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "CSR Policy",
-      "relationship": "complies_with",
-      "target": "Companies Act, 2013",
+      "relationship": "allocates_budget_to",
+      "target": "Unspent CSR Account",
       "chunk_ids": [
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035",
-        "chunk_00036",
-        "chunk_00037"
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00036",
+        "report_00037"
       ],
       "page_nos": [
         5
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "CSR Policy",
-      "relationship": "complies_with",
-      "target": "Income Tax Act, 1961",
-      "chunk_ids": [
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00074",
-        "chunk_00075"
-      ],
-      "page_nos": [
-        10
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "CSR Policy",
       "relationship": "defined_in",
-      "target": "CSR Committee",
+      "target": "Schedule VII",
       "chunk_ids": [
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029"
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00036",
+        "report_00037"
       ],
       "page_nos": [
-        4
+        5
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "CSR Policy",
-      "relationship": "governed_by",
-      "target": "Board of Directors",
-      "chunk_ids": [
-        "chunk_00061",
-        "chunk_00062",
-        "chunk_00063",
-        "chunk_00064",
-        "chunk_00065"
-      ],
-      "page_nos": [
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "CSR Policy",
-      "relationship": "governed_under",
-      "target": "Companies Act, 2013",
-      "chunk_ids": [
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00074",
-        "chunk_00075"
-      ],
-      "page_nos": [
-        10
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Chief Financial Officer",
       "relationship": "certifies",
-      "target": "CSR Policy",
+      "target": "CSR Budget",
       "chunk_ids": [
-        "chunk_00063",
-        "chunk_00064",
-        "chunk_00065",
-        "chunk_00066",
-        "chunk_00067"
+        "report_00061",
+        "report_00062",
+        "report_00063",
+        "report_00064",
+        "report_00065"
       ],
       "page_nos": [
         9
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Chief Financial Officer",
-      "relationship": "reports_to",
-      "target": "Board of Directors",
-      "chunk_ids": [
-        "chunk_00099",
-        "chunk_00100",
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103"
-      ],
-      "page_nos": [
-        12
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Companies (Corporate Social Responsibility) Rules, 2014",
-      "relationship": "defined_in",
-      "target": "Schedule VII",
-      "chunk_ids": [
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035"
-      ],
-      "page_nos": [
-        4,
-        5
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Companies (Corporate Social Responsibility) Rules, 2014",
-      "relationship": "defines",
-      "target": "Section 135",
-      "chunk_ids": [
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033"
-      ],
-      "page_nos": [
-        4,
-        5
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Companies (Corporate Social Responsibility) Rules, 2014",
-      "relationship": "defines",
-      "target": "Section 381",
-      "chunk_ids": [
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033"
-      ],
-      "page_nos": [
-        4,
-        5
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -2527,509 +3355,115 @@
       "relationship": "governed_under",
       "target": "Companies Act, 2013",
       "chunk_ids": [
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035",
-        "chunk_00036",
-        "chunk_00037"
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00036",
+        "report_00037"
       ],
       "page_nos": [
         5
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Companies Act, 2013",
-      "relationship": "complies_with",
-      "target": "Companies (Corporate Social Responsibility Policy) Amendment Rules, 2021",
+      "relationship": "contains",
+      "target": "Section 135",
       "chunk_ids": [
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011"
-      ],
-      "page_nos": [
-        2
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Companies Act, 2013",
-      "relationship": "complies_with",
-      "target": "Companies (Corporate Social Responsibility Policy) Rules, 2014",
-      "chunk_ids": [
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011"
-      ],
-      "page_nos": [
-        2
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Companies Act, 2013",
-      "relationship": "defined_in",
-      "target": "Companies (Corporate Social Responsibility) Rules, 2014",
-      "chunk_ids": [
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035"
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033"
       ],
       "page_nos": [
         4,
         5
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Companies Act, 2013",
+      "relationship": "contains",
+      "target": "Section 381",
+      "chunk_ids": [
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033"
+      ],
+      "page_nos": [
+        4,
+        5
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Companies Act, 2013",
       "relationship": "defined_in",
-      "target": "Corporate Social Responsibility Policy",
+      "target": "Section 135",
       "chunk_ids": [
-        "chunk_00011",
-        "chunk_00012",
-        "chunk_00013",
-        "chunk_00014",
-        "chunk_00015"
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00046",
+        "report_00047"
       ],
       "page_nos": [
         2,
-        3
+        6
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Companies Act, 2013",
       "relationship": "defined_in",
-      "target": "Schedule VII",
+      "target": "Section 2",
       "chunk_ids": [
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00050",
-        "chunk_00051"
-      ],
-      "page_nos": [
-        3,
-        4,
-        6,
-        7
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Companies Act, 2013",
-      "relationship": "defines_in",
-      "target": "Schedule VII",
-      "chunk_ids": [
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011"
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011"
       ],
       "page_nos": [
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Companies Act, 2013",
       "relationship": "governed_under",
-      "target": "Section 135",
+      "target": "Schedule VII",
       "chunk_ids": [
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011"
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00010",
+        "report_00011"
       ],
       "page_nos": [
         2
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Companies Act, 2013",
-      "relationship": "governs_under",
-      "target": "CSR Policy",
-      "chunk_ids": [
-        "chunk_00097",
-        "chunk_00098",
-        "chunk_00099",
-        "chunk_00100",
-        "chunk_00101"
-      ],
-      "page_nos": [
-        12
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "allocates_budget_to",
-      "target": "Clean Ganga Fund",
-      "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045"
-      ],
-      "page_nos": [
-        6
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "allocates_budget_to",
-      "target": "PM CARES Fund",
-      "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045"
-      ],
-      "page_nos": [
-        6
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "allocates_budget_to",
-      "target": "Prime Minister National Relief Fund",
-      "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045"
-      ],
-      "page_nos": [
-        6
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "allocates_budget_to",
-      "target": "Swachh Bharat Kosh",
-      "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045"
-      ],
-      "page_nos": [
-        6
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "allocates_budget_to",
-      "target": "Unspent Corporate Social Responsibility Account",
-      "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045"
-      ],
-      "page_nos": [
-        6
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "also_known_as",
-      "target": "SID CSR Policy",
-      "chunk_ids": [
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007"
-      ],
-      "page_nos": [
-        1,
-        2
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "approved_by",
-      "target": "Board of Directors",
-      "chunk_ids": [
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007"
-      ],
-      "page_nos": [
-        1,
-        2
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "benefits",
-      "target": "Armed Forces",
-      "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "benefits",
-      "target": "Children",
-      "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "benefits",
-      "target": "Differently Abled",
-      "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "benefits",
-      "target": "Elderly",
-      "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "benefits",
-      "target": "Scheduled Castes",
-      "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        6,
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "benefits",
-      "target": "Scheduled Tribes",
-      "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        6,
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "benefits",
-      "target": "minorities",
-      "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        6,
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "benefits",
-      "target": "other backward classes",
-      "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        6,
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "benefits",
-      "target": "women",
-      "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        6,
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3037,20 +3471,18 @@
       "relationship": "complies_with",
       "target": "Companies (Amendment) Act, 2019",
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005"
       ],
       "page_nos": [
         1,
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3058,20 +3490,18 @@
       "relationship": "complies_with",
       "target": "Companies (Amendment) Act, 2020",
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005"
       ],
       "page_nos": [
         1,
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3079,20 +3509,18 @@
       "relationship": "complies_with",
       "target": "Companies (Corporate Social Responsibility) Amendment Rules, 2021",
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005"
       ],
       "page_nos": [
         1,
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3100,27 +3528,63 @@
       "relationship": "complies_with",
       "target": "Companies Act, 2013",
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00050",
-        "chunk_00051"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         1,
         2,
-        6,
-        7
+        8,
+        9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Corporate Social Responsibility Policy",
+      "relationship": "defined_in",
+      "target": "Code on Wages, 2019",
+      "chunk_ids": [
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025"
+      ],
+      "page_nos": [
+        3,
+        4
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Corporate Social Responsibility Policy",
+      "relationship": "defined_in",
+      "target": "Companies (Corporate Social Responsibility) Rules, 2014",
+      "chunk_ids": [
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033"
+      ],
+      "page_nos": [
+        4,
+        5
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3128,18 +3592,25 @@
       "relationship": "defined_in",
       "target": "Companies Act, 2013",
       "chunk_ids": [
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025"
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
       ],
       "page_nos": [
         3,
-        4
+        4,
+        12,
+        13
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3147,17 +3618,119 @@
       "relationship": "defined_in",
       "target": "Schedule VII",
       "chunk_ids": [
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045"
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00079",
+        "report_00080",
+        "report_00081",
+        "report_00082",
+        "report_00083"
       ],
       "page_nos": [
-        6
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Corporate Social Responsibility Policy",
+      "relationship": "defined_in",
+      "target": "Section 135",
+      "chunk_ids": [
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051"
+      ],
+      "page_nos": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Corporate Social Responsibility Policy",
+      "relationship": "defined_in",
+      "target": "Sony India Private Limited",
+      "chunk_ids": [
+        "report_00091",
+        "report_00092",
+        "report_00093",
+        "report_00094",
+        "report_00095"
+      ],
+      "page_nos": [
+        11,
+        12
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Corporate Social Responsibility Policy",
+      "relationship": "focuses_on",
+      "target": "Animal Welfare",
+      "chunk_ids": [
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057"
+      ],
+      "page_nos": [
+        7,
+        8,
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Corporate Social Responsibility Policy",
+      "relationship": "focuses_on",
+      "target": "Armed Forces Welfare",
+      "chunk_ids": [
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
+      ],
+      "page_nos": [
+        8,
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3165,26 +3738,21 @@
       "relationship": "focuses_on",
       "target": "Disaster Relief",
       "chunk_ids": [
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
-        3,
-        4,
         7,
         8,
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3192,11 +3760,13 @@
       "relationship": "focuses_on",
       "target": "Education",
       "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -3204,7 +3774,7 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3212,11 +3782,13 @@
       "relationship": "focuses_on",
       "target": "Environment",
       "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -3224,7 +3796,7 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3232,11 +3804,13 @@
       "relationship": "focuses_on",
       "target": "Gender Equality & Women Empowerment",
       "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -3244,7 +3818,7 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3252,11 +3826,13 @@
       "relationship": "focuses_on",
       "target": "Healthcare",
       "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -3264,7 +3840,7 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3272,11 +3848,13 @@
       "relationship": "focuses_on",
       "target": "Heritage & Culture",
       "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -3284,19 +3862,21 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Corporate Social Responsibility Policy",
       "relationship": "focuses_on",
-      "target": "Poverty, Hunger & Livelihood",
+      "target": "Research & Development",
       "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -3304,27 +3884,7 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "focuses_on",
-      "target": "Rural Development",
-      "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3332,11 +3892,13 @@
       "relationship": "focuses_on",
       "target": "Sanitation & Drinking Water",
       "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -3344,7 +3906,7 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3352,11 +3914,13 @@
       "relationship": "focuses_on",
       "target": "Sports",
       "chunk_ids": [
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057"
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         7,
@@ -3364,51 +3928,7 @@
         9
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "governed_by",
-      "target": "Companies Act",
-      "chunk_ids": [
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105",
-        "chunk_00106",
-        "chunk_00107"
-      ],
-      "page_nos": [
-        12,
-        13
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "governed_under",
-      "target": "Code on Wages, 2019",
-      "chunk_ids": [
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011",
-        "chunk_00012",
-        "chunk_00013",
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025"
-      ],
-      "page_nos": [
-        2,
-        3,
-        4
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3416,75 +3936,18 @@
       "relationship": "governed_under",
       "target": "Companies Act, 2013",
       "chunk_ids": [
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011",
-        "chunk_00012",
-        "chunk_00013"
+        "report_00011",
+        "report_00012",
+        "report_00013",
+        "report_00014",
+        "report_00015"
       ],
       "page_nos": [
         2,
         3
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "governed_under",
-      "target": "Schedule VII",
-      "chunk_ids": [
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025"
-      ],
-      "page_nos": [
-        3,
-        4
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "governed_under",
-      "target": "Section 135",
-      "chunk_ids": [
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105"
-      ],
-      "page_nos": [
-        12,
-        13
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Corporate Social Responsibility Policy",
-      "relationship": "governed_under",
-      "target": "Section 8",
-      "chunk_ids": [
-        "chunk_00037",
-        "chunk_00038",
-        "chunk_00039",
-        "chunk_00040",
-        "chunk_00041"
-      ],
-      "page_nos": [
-        5,
-        6
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3492,38 +3955,181 @@
       "relationship": "issued_by",
       "target": "Board of Directors",
       "chunk_ids": [
-        "chunk_00001",
-        "chunk_00002",
-        "chunk_00003",
-        "chunk_00004",
-        "chunk_00005"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005"
       ],
       "page_nos": [
         1,
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Disaster Relief",
+      "relationship": "related_to",
+      "target": "Research & Development",
+      "chunk_ids": [
+        "report_00019",
+        "report_00020",
+        "report_00021",
+        "report_00022",
+        "report_00023"
+      ],
+      "page_nos": [
+        3
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Education",
+      "relationship": "includes",
+      "target": "Quality Primary Education",
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Education",
+      "relationship": "includes",
+      "target": "STEM",
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Education",
+      "relationship": "includes",
+      "target": "School Infrastructural Activities",
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Education",
+      "relationship": "includes",
+      "target": "School Uniforms, Books, Stationery, Meals, Journals, Computers, Equipments",
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Form CSR-1",
       "relationship": "defined_in",
-      "target": "Income Tax Act, 1961",
+      "target": "Companies Act, 2013",
       "chunk_ids": [
-        "chunk_00071",
-        "chunk_00072",
-        "chunk_00073",
-        "chunk_00074",
-        "chunk_00075",
-        "chunk_00076",
-        "chunk_00077"
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
       ],
       "page_nos": [
         10
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Form CSR-1",
+      "relationship": "verified_by",
+      "target": "Chartered Accountant",
+      "chunk_ids": [
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
+      ],
+      "page_nos": [
+        10
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Form CSR-1",
+      "relationship": "verified_by",
+      "target": "Company Secretary",
+      "chunk_ids": [
+        "report_00073",
+        "report_00074",
+        "report_00075",
+        "report_00076",
+        "report_00077"
+      ],
+      "page_nos": [
+        10
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Ongoing Project",
+      "relationship": "defined_in",
+      "target": "Corporate Social Responsibility Policy",
+      "chunk_ids": [
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033"
+      ],
+      "page_nos": [
+        4,
+        5
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3531,17 +4137,17 @@
       "relationship": "complies_with",
       "target": "Companies (Corporate Social Responsibility Policy) Amendment Rules, 2021",
       "chunk_ids": [
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009"
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
       ],
       "page_nos": [
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3549,17 +4155,17 @@
       "relationship": "complies_with",
       "target": "Companies (Corporate Social Responsibility Policy) Rules, 2014",
       "chunk_ids": [
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009"
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
       ],
       "page_nos": [
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3567,240 +4173,294 @@
       "relationship": "complies_with",
       "target": "Companies Act, 2013",
       "chunk_ids": [
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009"
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
       ],
       "page_nos": [
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "SID CSR Policy",
-      "relationship": "complies_with",
+      "relationship": "defined_in",
       "target": "Schedule VII",
       "chunk_ids": [
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009"
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
       ],
       "page_nos": [
         2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "SID CSR Policy",
+      "relationship": "focuses_on",
+      "target": "Socially Disadvantaged",
+      "chunk_ids": [
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
+      ],
+      "page_nos": [
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "SID CSR Policy",
+      "relationship": "governed_by",
+      "target": "CSR Committee",
+      "chunk_ids": [
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
+      ],
+      "page_nos": [
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sanitation & Drinking Water",
+      "relationship": "includes",
+      "target": "Health Awareness Camps",
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sanitation & Drinking Water",
+      "relationship": "includes",
+      "target": "Primary Health Care Centres",
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sanitation & Drinking Water",
+      "relationship": "includes",
+      "target": "Sanitation & Drinking Water",
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sanitation & Drinking Water",
+      "relationship": "includes",
+      "target": "Sanitation & Hygiene",
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sanitation & Drinking Water",
+      "relationship": "includes",
+      "target": "Vision Care",
+      "chunk_ids": [
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00052",
+        "report_00053"
+      ],
+      "page_nos": [
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Section 135",
-      "relationship": "defined_in",
-      "target": "Companies Act, 2013",
+      "relationship": "part_of",
+      "target": "Chartered Accountant",
       "chunk_ids": [
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00028",
-        "chunk_00029"
-      ],
-      "page_nos": [
-        4
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Sony India Private Limited",
-      "relationship": "allocates_budget_to",
-      "target": "Clean Ganga Fund",
-      "chunk_ids": [
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
-      ],
-      "page_nos": [
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Sony India Private Limited",
-      "relationship": "allocates_budget_to",
-      "target": "Unspent Corporate Social Responsibility Account",
-      "chunk_ids": [
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049"
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051"
       ],
       "page_nos": [
         6,
         7
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
-      "relationship": "benefits",
-      "target": "Armed Forces",
+      "relationship": "allocates_budget_to",
+      "target": "Corporate Social Responsibility Policy",
       "chunk_ids": [
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035"
       ],
       "page_nos": [
-        8,
-        9
+        4,
+        5
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
-      "relationship": "benefits",
-      "target": "Scheduled Castes",
+      "relationship": "allocates_budget_to",
+      "target": "Ongoing Project",
       "chunk_ids": [
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049"
       ],
       "page_nos": [
         6,
-        7,
-        8,
-        9
+        7
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
-      "relationship": "benefits",
-      "target": "Scheduled Tribes",
+      "relationship": "complies_with",
+      "target": "Chartered Accountant",
       "chunk_ids": [
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051"
       ],
       "page_nos": [
         6,
-        7,
-        8,
-        9
+        7
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
-      "relationship": "benefits",
-      "target": "minorities",
+      "relationship": "complies_with",
+      "target": "Companies (Amendment) Act, 2019",
       "chunk_ids": [
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
       ],
       "page_nos": [
-        6,
-        7,
-        8,
-        9
+        1,
+        2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
-      "relationship": "benefits",
-      "target": "other backward classes",
+      "relationship": "complies_with",
+      "target": "Companies (Amendment) Act, 2020",
       "chunk_ids": [
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
       ],
       "page_nos": [
-        6,
-        7,
-        8,
-        9
+        1,
+        2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
-      "relationship": "benefits",
-      "target": "women",
+      "relationship": "complies_with",
+      "target": "Companies (Corporate Social Responsibility) Amendment Rules, 2021",
       "chunk_ids": [
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
       ],
       "page_nos": [
-        6,
-        7,
-        8,
-        9
+        1,
+        2
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3808,18 +4468,18 @@
       "relationship": "complies_with",
       "target": "Companies (Corporate Social Responsibility) Rules, 2014",
       "chunk_ids": [
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033"
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035"
       ],
       "page_nos": [
         4,
         5
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3827,25 +4487,52 @@
       "relationship": "complies_with",
       "target": "Companies Act, 2013",
       "chunk_ids": [
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105"
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00037",
+        "report_00038",
+        "report_00039",
+        "report_00040",
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00101",
+        "report_00102",
+        "report_00103",
+        "report_00104",
+        "report_00105"
       ],
       "page_nos": [
+        1,
+        2,
+        3,
+        4,
+        5,
         6,
         7,
         12,
         13
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3853,53 +4540,50 @@
       "relationship": "complies_with",
       "target": "Corporate Social Responsibility Policy",
       "chunk_ids": [
-        "chunk_00009",
-        "chunk_00010",
-        "chunk_00011",
-        "chunk_00012",
-        "chunk_00013",
-        "chunk_00014",
-        "chunk_00015",
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00026",
-        "chunk_00027",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035",
-        "chunk_00039",
-        "chunk_00040",
-        "chunk_00041",
-        "chunk_00042",
-        "chunk_00043",
-        "chunk_00044",
-        "chunk_00045",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059",
-        "chunk_00065",
-        "chunk_00066",
-        "chunk_00067",
-        "chunk_00068",
-        "chunk_00069",
-        "chunk_00070",
-        "chunk_00071",
-        "chunk_00091",
-        "chunk_00092",
-        "chunk_00093",
-        "chunk_00094",
-        "chunk_00095"
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00012",
+        "report_00013",
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00037",
+        "report_00038",
+        "report_00039",
+        "report_00040",
+        "report_00041",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00065",
+        "report_00066",
+        "report_00067",
+        "report_00068",
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00077",
+        "report_00078",
+        "report_00079",
+        "report_00080",
+        "report_00081",
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
       ],
       "page_nos": [
         2,
@@ -3912,10 +4596,67 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "complies_with",
+      "target": "Net Profits",
+      "chunk_ids": [
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033"
+      ],
+      "page_nos": [
+        4,
+        5
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "complies_with",
+      "target": "Schedule VII",
+      "chunk_ids": [
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045"
+      ],
+      "page_nos": [
+        6
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "complies_with",
+      "target": "Section 8",
+      "chunk_ids": [
+        "report_00037",
+        "report_00038",
+        "report_00039",
+        "report_00040",
+        "report_00041"
+      ],
+      "page_nos": [
+        5,
+        6
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3923,24 +4664,105 @@
       "relationship": "contributes_to",
       "target": "Clean Ganga Fund",
       "chunk_ids": [
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055"
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
       ],
       "page_nos": [
         6,
         7,
+        8,
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "contributes_to",
+      "target": "Disaster Relief",
+      "chunk_ids": [
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055"
+      ],
+      "page_nos": [
+        7,
         8
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "contributes_to",
+      "target": "Education",
+      "chunk_ids": [
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055"
+      ],
+      "page_nos": [
+        7,
+        8
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "contributes_to",
+      "target": "Healthcare",
+      "chunk_ids": [
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055"
+      ],
+      "page_nos": [
+        7,
+        8
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "contributes_to",
+      "target": "Heritage & Culture",
+      "chunk_ids": [
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055"
+      ],
+      "page_nos": [
+        7,
+        8
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3948,18 +4770,36 @@
       "relationship": "contributes_to",
       "target": "PM CARES Fund",
       "chunk_ids": [
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049"
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045"
       ],
       "page_nos": [
-        6,
-        7
+        6
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "contributes_to",
+      "target": "Poverty, Hunger & Livelihood",
+      "chunk_ids": [
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055"
+      ],
+      "page_nos": [
+        7,
+        8
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3967,18 +4807,17 @@
       "relationship": "contributes_to",
       "target": "Prime Minister National Relief Fund",
       "chunk_ids": [
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049"
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045"
       ],
       "page_nos": [
-        6,
-        7
+        6
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -3986,18 +4825,68 @@
       "relationship": "contributes_to",
       "target": "Prime Minister’s National Relief Fund",
       "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055"
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
+      ],
+      "page_nos": [
+        7,
+        8,
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "contributes_to",
+      "target": "Sanitation & Drinking Water",
+      "chunk_ids": [
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055"
       ],
       "page_nos": [
         7,
         8
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "contributes_to",
+      "target": "Schedule VII",
+      "chunk_ids": [
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051"
+      ],
+      "page_nos": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -4005,283 +4894,65 @@
       "relationship": "contributes_to",
       "target": "Swachh Bharat Kosh",
       "chunk_ids": [
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055"
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00056",
+        "report_00057"
       ],
       "page_nos": [
         6,
         7,
-        8
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Sony India Private Limited",
-      "relationship": "defined_in",
-      "target": "Corporate Social Responsibility Policy",
-      "chunk_ids": [
-        "chunk_00101",
-        "chunk_00102",
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105"
-      ],
-      "page_nos": [
-        12,
-        13
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Sony India Private Limited",
-      "relationship": "focuses_on",
-      "target": "Disaster Relief",
-      "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
-      ],
-      "page_nos": [
-        7,
         8,
         9
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
-      "relationship": "focuses_on",
-      "target": "Education",
+      "relationship": "contributes_to",
+      "target": "Unspent CSR Account",
       "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035"
       ],
       "page_nos": [
-        7,
-        8,
-        9
+        4,
+        5
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
-      "relationship": "focuses_on",
-      "target": "Environment",
+      "relationship": "contributes_to",
+      "target": "Unspent Corporate Social Responsibility Account",
       "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051"
       ],
       "page_nos": [
-        7,
-        8,
-        9
+        6,
+        7
       ],
       "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Sony India Private Limited",
-      "relationship": "focuses_on",
-      "target": "Gender Equality & Women Empowerment",
-      "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Sony India Private Limited",
-      "relationship": "focuses_on",
-      "target": "Healthcare",
-      "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Sony India Private Limited",
-      "relationship": "focuses_on",
-      "target": "Heritage & Culture",
-      "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Sony India Private Limited",
-      "relationship": "focuses_on",
-      "target": "Poverty, Hunger & Livelihood",
-      "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Sony India Private Limited",
-      "relationship": "focuses_on",
-      "target": "Rural Development",
-      "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Sony India Private Limited",
-      "relationship": "focuses_on",
-      "target": "Sanitation & Drinking Water",
-      "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
-      ]
-    },
-    {
-      "source": "Sony India Private Limited",
-      "relationship": "focuses_on",
-      "target": "Sports",
-      "chunk_ids": [
-        "chunk_00051",
-        "chunk_00052",
-        "chunk_00053",
-        "chunk_00054",
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
-      ],
-      "page_nos": [
-        7,
-        8,
-        9
-      ],
-      "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -4289,37 +4960,93 @@
       "relationship": "governed_by",
       "target": "Board of Directors",
       "chunk_ids": [
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105",
-        "chunk_00106",
-        "chunk_00107"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049"
+      ],
+      "page_nos": [
+        1,
+        2,
+        6,
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "governed_by",
+      "target": "Board of the Company",
+      "chunk_ids": [
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
       ],
       "page_nos": [
         12,
         13
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
       "relationship": "governed_by",
-      "target": "CSR Committee",
+      "target": "Corporate Social Responsibility Policy",
       "chunk_ids": [
-        "chunk_00055",
-        "chunk_00056",
-        "chunk_00057",
-        "chunk_00058",
-        "chunk_00059"
+        "report_00051",
+        "report_00052",
+        "report_00053",
+        "report_00054",
+        "report_00055",
+        "report_00091",
+        "report_00092",
+        "report_00093",
+        "report_00094",
+        "report_00095"
       ],
       "page_nos": [
+        7,
         8,
-        9
+        11,
+        12
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "governed_under",
+      "target": "Code on Wages, 2019",
+      "chunk_ids": [
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00012",
+        "report_00013"
+      ],
+      "page_nos": [
+        2,
+        3
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -4327,18 +5054,115 @@
       "relationship": "governed_under",
       "target": "Companies Act, 2013",
       "chunk_ids": [
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033",
-        "chunk_00034",
-        "chunk_00035"
+        "report_00009",
+        "report_00010",
+        "report_00011",
+        "report_00012",
+        "report_00013",
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045"
       ],
       "page_nos": [
+        2,
+        3,
         4,
-        5
+        5,
+        6
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "governed_under",
+      "target": "Corporate Social Responsibility Policy",
+      "chunk_ids": [
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059"
+      ],
+      "page_nos": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "governed_under",
+      "target": "Section 135",
+      "chunk_ids": [
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00101",
+        "report_00102",
+        "report_00103",
+        "report_00104",
+        "report_00105"
+      ],
+      "page_nos": [
+        6,
+        7,
+        12,
+        13
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "has_committee",
+      "target": "Board of Directors",
+      "chunk_ids": [
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00050",
+        "report_00051",
+        "report_00093",
+        "report_00094",
+        "report_00095",
+        "report_00096",
+        "report_00097",
+        "report_00101",
+        "report_00102",
+        "report_00103",
+        "report_00104",
+        "report_00105"
+      ],
+      "page_nos": [
+        6,
+        7,
+        11,
+        12,
+        13
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
@@ -4346,37 +5170,56 @@
       "relationship": "has_committee",
       "target": "CSR Committee",
       "chunk_ids": [
-        "chunk_00021",
-        "chunk_00022",
-        "chunk_00023",
-        "chunk_00024",
-        "chunk_00025",
-        "chunk_00065",
-        "chunk_00066",
-        "chunk_00067",
-        "chunk_00068",
-        "chunk_00069",
-        "chunk_00070",
-        "chunk_00071",
-        "chunk_00077",
-        "chunk_00078",
-        "chunk_00079",
-        "chunk_00080",
-        "chunk_00081",
-        "chunk_00095",
-        "chunk_00096",
-        "chunk_00097",
-        "chunk_00098",
-        "chunk_00099",
-        "chunk_00103",
-        "chunk_00104",
-        "chunk_00105",
-        "chunk_00106",
-        "chunk_00107"
+        "report_00001",
+        "report_00002",
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009",
+        "report_00023",
+        "report_00024",
+        "report_00025",
+        "report_00026",
+        "report_00027",
+        "report_00055",
+        "report_00056",
+        "report_00057",
+        "report_00058",
+        "report_00059",
+        "report_00065",
+        "report_00066",
+        "report_00067",
+        "report_00068",
+        "report_00069",
+        "report_00070",
+        "report_00071",
+        "report_00077",
+        "report_00078",
+        "report_00079",
+        "report_00080",
+        "report_00081",
+        "report_00082",
+        "report_00083",
+        "report_00093",
+        "report_00094",
+        "report_00095",
+        "report_00096",
+        "report_00097",
+        "report_00103",
+        "report_00104",
+        "report_00105",
+        "report_00106",
+        "report_00107"
       ],
       "page_nos": [
+        1,
+        2,
         3,
         4,
+        8,
         9,
         10,
         11,
@@ -4384,71 +5227,351 @@
         13
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
-      "relationship": "implements",
+      "relationship": "has_committee",
+      "target": "Corporate Social Responsibility Committee",
+      "chunk_ids": [
+        "report_00021",
+        "report_00022",
+        "report_00023",
+        "report_00024",
+        "report_00025"
+      ],
+      "page_nos": [
+        3,
+        4
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "has_policy",
       "target": "Corporate Social Responsibility Policy",
       "chunk_ids": [
-        "chunk_00037",
-        "chunk_00038",
-        "chunk_00039",
-        "chunk_00040",
-        "chunk_00041",
-        "chunk_00045",
-        "chunk_00046",
-        "chunk_00047",
-        "chunk_00048",
-        "chunk_00049",
-        "chunk_00050",
-        "chunk_00051"
+        "report_00039",
+        "report_00040",
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045",
+        "report_00079",
+        "report_00080",
+        "report_00081",
+        "report_00082",
+        "report_00083"
       ],
       "page_nos": [
         5,
         6,
-        7
+        10,
+        11
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
       "relationship": "implements",
-      "target": "SID CSR Policy",
+      "target": "Corporate Social Responsibility Policy",
       "chunk_ids": [
-        "chunk_00005",
-        "chunk_00006",
-        "chunk_00007",
-        "chunk_00008",
-        "chunk_00009"
+        "report_00031",
+        "report_00032",
+        "report_00033",
+        "report_00034",
+        "report_00035",
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049",
+        "report_00101",
+        "report_00102",
+        "report_00103",
+        "report_00104",
+        "report_00105"
       ],
       "page_nos": [
-        2
+        4,
+        5,
+        6,
+        7,
+        12,
+        13
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     },
     {
       "source": "Sony India Private Limited",
-      "relationship": "responsible_for",
-      "target": "Corporate Social Responsibility Policy",
+      "relationship": "implements",
+      "target": "Ongoing Project",
       "chunk_ids": [
-        "chunk_00029",
-        "chunk_00030",
-        "chunk_00031",
-        "chunk_00032",
-        "chunk_00033"
+        "report_00029",
+        "report_00030",
+        "report_00031",
+        "report_00032",
+        "report_00033"
       ],
       "page_nos": [
         4,
         5
       ],
       "source_documents": [
-        "report.pdf"
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "implements",
+      "target": "Sony India Private Limited CSR Policy",
+      "chunk_ids": [
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
+      ],
+      "page_nos": [
+        1,
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "implements",
+      "target": "Unspent Corporate Social Responsibility Account",
+      "chunk_ids": [
+        "report_00041",
+        "report_00042",
+        "report_00043",
+        "report_00044",
+        "report_00045"
+      ],
+      "page_nos": [
+        6
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited",
+      "relationship": "located_in",
+      "target": "India",
+      "chunk_ids": [
+        "report_00005",
+        "report_00006",
+        "report_00007",
+        "report_00008",
+        "report_00009"
+      ],
+      "page_nos": [
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited CSR Policy",
+      "relationship": "defined_in",
+      "target": "Companies (Amendment) Act, 2019",
+      "chunk_ids": [
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
+      ],
+      "page_nos": [
+        1,
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited CSR Policy",
+      "relationship": "defined_in",
+      "target": "Companies (Amendment) Act, 2020",
+      "chunk_ids": [
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
+      ],
+      "page_nos": [
+        1,
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited CSR Policy",
+      "relationship": "defined_in",
+      "target": "Companies (Corporate Social Responsibility) Amendment Rules, 2021",
+      "chunk_ids": [
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
+      ],
+      "page_nos": [
+        1,
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Sony India Private Limited CSR Policy",
+      "relationship": "defined_in",
+      "target": "Companies Act, 2013",
+      "chunk_ids": [
+        "report_00003",
+        "report_00004",
+        "report_00005",
+        "report_00006",
+        "report_00007"
+      ],
+      "page_nos": [
+        1,
+        2
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Unspent Corporate Social Responsibility Account",
+      "relationship": "contributes_to",
+      "target": "Ongoing Project",
+      "chunk_ids": [
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049"
+      ],
+      "page_nos": [
+        6,
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Unspent Corporate Social Responsibility Account",
+      "relationship": "defined_in",
+      "target": "Companies Act, 2013",
+      "chunk_ids": [
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049"
+      ],
+      "page_nos": [
+        6,
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Unspent Corporate Social Responsibility Account",
+      "relationship": "transfers_to",
+      "target": "Clean Ganga Fund",
+      "chunk_ids": [
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049"
+      ],
+      "page_nos": [
+        6,
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Unspent Corporate Social Responsibility Account",
+      "relationship": "transfers_to",
+      "target": "PM CARES Fund",
+      "chunk_ids": [
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049"
+      ],
+      "page_nos": [
+        6,
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Unspent Corporate Social Responsibility Account",
+      "relationship": "transfers_to",
+      "target": "Prime Minister National Relief Fund",
+      "chunk_ids": [
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049"
+      ],
+      "page_nos": [
+        6,
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
+      ]
+    },
+    {
+      "source": "Unspent Corporate Social Responsibility Account",
+      "relationship": "transfers_to",
+      "target": "Swachh Bharat Kosh",
+      "chunk_ids": [
+        "report_00045",
+        "report_00046",
+        "report_00047",
+        "report_00048",
+        "report_00049"
+      ],
+      "page_nos": [
+        6,
+        7
+      ],
+      "source_documents": [
+        "C:\\Users\\abhinavr\\AppData\\Local\\Temp\\tmpr02ekkbg\\report.pdf"
       ]
     }
   ]

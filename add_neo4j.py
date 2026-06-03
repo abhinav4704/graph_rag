@@ -1,6 +1,10 @@
 
 import json
+import re
+
 from neo4j import GraphDatabase
+
+_ENTITY_BATCH_SIZE = 500
 
 
 class Neo4jGraphLoader:
@@ -79,93 +83,59 @@ class Neo4jGraphLoader:
         self,
         entities,
     ):
-
+        """
+        Batch-load entities using UNWIND for efficiency.
+        One session handles all batches.
+        """
         query = """
-        MERGE (e:Entity {
-            name: $name
-        })
-
+        UNWIND $batch AS ent
+        MERGE (e:Entity {name: ent.name})
         SET
-            e.type = $type,
-            e.aliases = $aliases,
-            e.chunk_ids = $chunk_ids,
-            e.page_nos = $page_nos,
-            e.source_documents = $source_documents
+            e.type             = ent.type,
+            e.aliases          = ent.aliases,
+            e.chunk_ids        = ent.chunk_ids,
+            e.page_nos         = ent.page_nos,
+            e.source_documents = ent.source_documents
         """
 
+        batch = [
+            {
+                "name":             ent["name"],
+                "type":             ent.get("type", ""),
+                "aliases":          ent.get("aliases", []),
+                "chunk_ids":        ent.get("chunk_ids", []),
+                "page_nos":         ent.get("page_nos", []),
+                "source_documents": ent.get("source_documents", []),
+            }
+            for ent in entities
+        ]
+
         with self.driver.session() as session:
-
-            for entity in entities:
-
-                session.run(
-                    query,
-                    name=entity["name"],
-                    type=entity.get(
-                        "type",
-                        ""
-                    ),
-                    aliases=entity.get(
-                        "aliases",
-                        []
-                    ),
-                    chunk_ids=entity.get(
-                        "chunk_ids",
-                        []
-                    ),
-                    page_nos=entity.get(
-                        "page_nos",
-                        []
-                    ),
-                    source_documents=entity.get(
-                        "source_documents",
-                        []
-                    ),
-                )
+            for i in range(0, len(batch), _ENTITY_BATCH_SIZE):
+                session.run(query, batch=batch[i : i + _ENTITY_BATCH_SIZE])
 
     def _load_relationships(
         self,
         relationships,
     ):
-
+        """
+        Load relationships one by one (dynamic rel-types prevent UNWIND),
+        but reuse a single session for the whole set.
+        """
         with self.driver.session() as session:
-
             for rel in relationships:
-
-                import re
-
-                relationship_type = (
-                    rel["relationship"]
-                    .upper()
-                )
-
-                relationship_type = re.sub(
-                    r"[^A-Z0-9_]",
-                    "_",
-                    relationship_type
-                )
-
-                relationship_type = re.sub(
-                    r"_+",
-                    "_",
-                    relationship_type
-                )
-
-                relationship_type = relationship_type.strip("_")
+                relationship_type = rel["relationship"].upper()
+                relationship_type = re.sub(r"[^A-Z0-9_]", "_", relationship_type)
+                relationship_type = re.sub(r"_+", "_", relationship_type)
+                relationship_type = relationship_type.strip("_") or "RELATED_TO"
 
                 query = f"""
-                MATCH (a:Entity {{
-                    name: $source
-                }})
-
-                MATCH (b:Entity {{
-                    name: $target
-                }})
-
+                MATCH (a:Entity {{name: $source}})
+                MATCH (b:Entity {{name: $target}})
                 MERGE (a)-[r:{relationship_type}]->(b)
-
                 SET
-                    r.chunk_ids = $chunk_ids,
-                    r.page_nos = $page_nos,
+                    r.chunk_ids        = $chunk_ids,
+                    r.page_nos         = $page_nos,
                     r.source_documents = $source_documents
                 """
 
@@ -173,16 +143,7 @@ class Neo4jGraphLoader:
                     query,
                     source=rel["source"],
                     target=rel["target"],
-                    chunk_ids=rel.get(
-                        "chunk_ids",
-                        []
-                    ),
-                    page_nos=rel.get(
-                        "page_nos",
-                        []
-                    ),
-                    source_documents=rel.get(
-                        "source_documents",
-                        []
-                    ),
+                    chunk_ids=rel.get("chunk_ids", []),
+                    page_nos=rel.get("page_nos", []),
+                    source_documents=rel.get("source_documents", []),
                 )
